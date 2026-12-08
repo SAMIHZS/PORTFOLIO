@@ -1,0 +1,299 @@
+/* ==========================================================================
+   SHAIK SAMI HASSAN — CYBERSECURITY PORTFOLIO
+   Responsive Stylesheet (responsive.css)
+   Breakpoints: 450px (Small Mobile), 600px (Mobile), 770px (Tablet), 974px (Laptop)
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. Tablet / Small Laptop Breakpoint (≤ 974px)
+   -------------------------------------------------------------------------- */
+@media (max-width: 974px) {
+  .nav-toggle {
+    display: flex;
+    z-index: 1001;
+    width: 42px;
+    height: 42px;
+  }
+
+  .nav-desktop-cta {
+    display: none;
+  }
+
+  .nav-menu {
+    position: fixed;
+    top: var(--header-height);
+    left: 0;
+    right: 0;
+    background-color: var(--color-canvas);
+    border-bottom: 1px solid var(--color-hairline);
+    padding: var(--space-md);
+    flex-direction: column;
+    align-items: stretch;
+    gap: 4px;
+    max-height: 0;
+    opacity: 0;
+    visibility: hidden;
+    overflow: hidden;
+    transition: max-height 250ms ease-in-out, opacity 200ms ease-in-out;
+  }
+
+  .nav-menu.open {
+    max-height: calc(100vh - var(--header-height));
+    opacity: 1;
+    visibility: visible;
+    overflow-y: auto;
+  }
+
+  .nav-link {
+    padding: 12px 14px;
+    font-size: 0.9375rem;
+    min-height: 44px;
+    border-radius: var(--radius-xs);
+  }
+
+  .nav-link.active {
+    background-color: var(--color-canvas-warm);
+    border-left: 3px solid var(--color-primary);
+  }
+
+  .nav-mobile-cta {
+    display: block;
+    margin-top: var(--space-xs);
+    padding-top: var(--space-sm);
+    border-top: 1px solid var(--color-divider);
+  }
+
+  .nav-mobile-cta .btn {
+    width: 100%;
+    min-height: 44px;
+  }
+
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-sm);
+  }
+
+  .hero-content {
+    display: contents;
+  }
+
+  .hero-eyebrow {
+    order: 1;
+  }
+
+  .hero-headline-group {
+    order: 2;
+    margin-bottom: 0;
+  }
+
+  .hero-portrait-wrap {
+    order: 3;
+    justify-content: center;
+    margin: var(--space-sm) 0 var(--space-md);
+  }
+
+  .hero-lead {
+    order: 4;
+  }
+
+  .hero-cta-group {
+    order: 5;
+  }
+
+  .hero-social-links {
+    order: 6;
+  }
+
+  .hero-portrait-organic {
+    max-width: 280px;
+  }
+
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-xl);
+  }
+
+  .telemetry-bar {
+    grid-template-columns: repeat(2, 1fr);
+    padding: var(--space-md);
+    gap: var(--space-md);
+  }
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   2. Tablet Breakpoint (≤ 770px)
+   -------------------------------------------------------------------------- */
+@media (max-width: 770px) {
+  .section {
+    padding-top: var(--space-xxxl);
+    padding-bottom: var(--space-xxxl);
+  }
+
+  .section-header {
+    margin-bottom: var(--space-xxl);
+  }
+
+  .card,
+  .content-card,
+  .project-card,
+  .skill-cluster {
+    padding: var(--space-lg);
+  }
+
+  /* Channel Columns Stack & Drop Vertical Divider */
+  .contact-channel-row {
+    grid-template-columns: 1fr;
+  }
+
+  .channel-column {
+    border-right: none;
+    border-bottom: 1px solid var(--color-divider);
+    padding: var(--space-lg);
+  }
+
+  .channel-column:last-child {
+    border-bottom: none;
+  }
+
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .findings-table,
+  .evidence-table {
+    display: block;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   3. Mobile Breakpoint (≤ 600px)
+   -------------------------------------------------------------------------- */
+@media (max-width: 600px) {
+  :root {
+    --header-height: 64px;
+  }
+
+  .logo-subtitle {
+    display: none;
+  }
+
+  .logo-title {
+    font-size: 1rem;
+  }
+
+  .hero-band {
+    padding-top: calc(var(--header-height) + var(--space-xxl));
+    padding-bottom: var(--space-xxxl);
+  }
+
+  .hero-title {
+    font-size: clamp(1.85rem, 7vw, 2.35rem);
+  }
+
+  .hero-lead {
+    font-size: 1rem;
+    margin-bottom: var(--space-xl);
+  }
+
+  .hero-portrait-organic {
+    max-width: 224px;
+  }
+
+  .hero-cta-group {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero-cta-group .btn {
+    width: 100%;
+    min-height: 44px;
+  }
+
+  .telemetry-bar {
+    margin-top: var(--space-xxl);
+    padding: var(--space-md);
+    gap: var(--space-md);
+  }
+
+  .telemetry-num {
+    font-size: 1.75rem;
+  }
+
+  .timeline {
+    padding-left: var(--space-lg);
+  }
+
+  .timeline-bullet {
+    left: calc(-1 * var(--space-lg) - 5px);
+  }
+
+  .project-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .project-actions .btn {
+    width: 100%;
+    min-height: 44px;
+  }
+
+  .modal-dialog {
+    padding: var(--space-sm);
+  }
+
+  .modal-nav-btn {
+    display: none;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   4. Small Mobile Breakpoint (≤ 450px)
+   -------------------------------------------------------------------------- */
+@media (max-width: 450px) {
+  .container {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .btn {
+    white-space: normal;
+    text-align: center;
+    max-width: 100%;
+    height: auto;
+  }
+
+  .timeline-links {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .timeline-links .btn {
+    width: 100%;
+  }
+
+  .hero-social-links {
+    gap: var(--space-xs) var(--space-md);
+  }
+
+  .social-link {
+    min-height: 36px;
+  }
+
+  .footer-content {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-sm);
+  }
+
+  .footer-links {
+    flex-direction: column;
+    gap: var(--space-xs);
+  }
+}

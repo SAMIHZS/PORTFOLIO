@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Email Security Analysis &amp; Phishing Investigation | Case Study | Shaik Sami Hassan</title>
+  <meta name="description" content="Technical forensic analysis of email headers, SPF/DKIM/DMARC authentication, and phishing indicators by Shaik Sami Hassan." />
+  <link rel="canonical" href="https://samihzs.in/projects/email-security-analysis.html" />
+  <meta http-equiv="Content-Security-Policy"
+    content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self';" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Email Security Analysis &amp; Phishing Investigation | Shaik Sami Hassan" />
+  <meta property="og:description" content="Forensic analysis of email headers, DNS validation, and social engineering indicators to classify legitimate, suspicious, and phishing messages." />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://samihzs.in/projects/email-security-analysis.html" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="../favicon.ico" />
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/images/icons/favicon-32x32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../assets/images/icons/apple-touch-icon.png" />
+  <meta name="theme-color" content="#ffffff" />
+
+  <!-- Typography: Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;350;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="../assets/css/style.css?v=20261208" />
+  <link rel="stylesheet" href="../assets/css/components.css?v=20261208" />
+  <link rel="stylesheet" href="../assets/css/responsive.css?v=20261208" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="site-header" role="banner">
+    <div class="container nav-container">
+      <a href="../index.html" class="site-logo" aria-label="Shaik Sami Hassan Portfolio Home">
+        <div class="logo-wordmark">
+          <div class="logo-brand-mark">SSH</div>
+          <div class="logo-text-group">
+            <span class="logo-title">SHAIK SAMI HASSAN</span>
+            <span class="logo-subtitle">Cybersecurity &bull; Application Security</span>
+          </div>
+        </div>
+      </a>
+
+      <nav aria-label="Main Navigation">
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="../index.html#about" class="nav-link">About</a></li>
+          <li><a href="../index.html#experience" class="nav-link">Experience</a></li>
+          <li><a href="../index.html#skills" class="nav-link">Skills</a></li>
+          <li><a href="../index.html#projects" class="nav-link active">Projects</a></li>
+          <li><a href="../index.html#certifications" class="nav-link">Credentials</a></li>
+          <li><a href="../index.html#contact" class="nav-link">Contact</a></li>
+          <li class="nav-mobile-cta">
+            <a href="../assets/resume/resume.pdf" class="btn btn-primary btn-sm" target="_blank" rel="noopener noreferrer">
+              Resume (PDF)
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="../assets/resume/resume.pdf" class="btn btn-secondary btn-sm nav-desktop-cta" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" class="btn-icon" aria-hidden="true"><path d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z"/></svg>
+          Resume
+        </a>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navMenu">
+          <div class="nav-toggle-icon">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <header class="case-study-hero">
+      <div class="container container-reading">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="../index.html">Home</a>
+          <span>/</span>
+          <a href="../index.html#projects">Projects</a>
+          <span>/</span>
+          <span aria-current="page">Email Security Analysis</span>
+        </nav>
+
+        <div class="hero-eyebrow">
+          Email Forensics &bull; Threat Analysis &bull; Phishing Investigation
+        </div>
+
+        <h1 class="hero-title">Email Security Analysis &amp; Phishing Investigation</h1>
+        <!-- Oracle Gold Rule (40x4px) -->
+        <div class="hero-eyebrow-rule" aria-hidden="true"></div>
+        <p class="hero-lead">
+          A hands-on forensic investigation conducted in Kali Linux dissecting raw email headers, SPF/DKIM/DMARC records, sender infrastructure, and social engineering indicators to classify messages into verified verdicts.
+        </p>
+
+        <div class="case-meta-grid">
+          <div class="case-meta-item">
+            <span class="case-meta-label">Program</span>
+            <span class="case-meta-val">Future Interns (Task 02)</span>
+          </div>
+          <div class="case-meta-item">
+            <span class="case-meta-label">Environment</span>
+            <span class="case-meta-val">Kali Linux Terminal Forensics</span>
+          </div>
+          <div class="case-meta-item">
+            <span class="case-meta-label">Samples Investigated</span>
+            <span class="case-meta-val">3 Categorized Case Studies</span>
+          </div>
+          <div class="case-meta-item">
+            <span class="case-meta-label">Core Protocols</span>
+            <span class="case-meta-val">SPF &bull; DKIM &bull; DMARC &bull; DNS</span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <article class="case-body">
+      <div class="container container-reading">
+        
+        <section class="case-content-block">
+          <h2>1. Investigation Objective &amp; Environment</h2>
+          <p>
+            Phishing and fraudulent correspondence remain the primary entry point for modern cyber intrusions. This investigation was structured to develop practical analytical skills in dissecting raw RFC 5322 email headers, verifying cryptographic signatures, querying domain infrastructure, and detecting social engineering indicators.
+          </p>
+          <p>
+            The investigation was conducted inside a dedicated Kali Linux virtual analysis environment using command-line utilities (<code>grep</code>, <code>dig</code>, <code>whois</code>) alongside the Google Admin Toolbox Message Header Analyzer.
+          </p>
+        </section>
+
+        <section class="case-content-block">
+          <h2>2. Technical Authentication Protocols Evaluated</h2>
+          <p>
+            Each email sample was subjected to a rigorous technical validation pipeline:
+          </p>
+          <ul>
+            <li><strong>SPF (Sender Policy Framework):</strong> Inspected DNS TXT records to confirm whether the originating mail server IP was authorized to dispatch mail for the sender domain.</li>
+            <li><strong>DKIM (DomainKeys Identified Mail):</strong> Verified the cryptographic signature in the <code>DKIM-Signature</code> header against the sender's public key published in DNS.</li>
+            <li><strong>DMARC (Domain-based Message Authentication, Reporting &amp; Conformance):</strong> Validated domain alignment between the "From" header and SPF/DKIM domains, checking enforcement policies (<code>p=none</code>, <code>p=quarantine</code>, <code>p=reject</code>).</li>
+            <li><strong>Received Header Hop Forensics:</strong> Traced intermediate SMTP relays to detect open relays or anomalous transit nodes.</li>
+          </ul>
+        </section>
+
+        <section class="case-content-block">
+          <h2>3. Case-by-Case Investigation Findings</h2>
+          <p>
+            Three diverse email scenarios were analyzed to compare behavioral and technical traits:
+          </p>
+
+          <table class="evidence-table">
+            <thead>
+              <tr>
+                <th>Sample ID</th>
+                <th>Scenario / Context</th>
+                <th>Authentication Results</th>
+                <th>Analyst Verdict</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Sample 01</strong></td>
+                <td>Official X (Twitter) Security Alert regarding login from a new device.</td>
+                <td>
+                  SPF: <code>PASS</code><br />
+                  DKIM: <code>PASS</code><br />
+                  DMARC: <code>PASS</code>
+                </td>
+                <td><span class="badge badge-emerald">SAFE</span></td>
+              </tr>
+              <tr>
+                <td><strong>Sample 02</strong></td>
+                <td>UPS Package Delivery Notification demanding confirmation fee for delivery release.</td>
+                <td>
+                  SPF: <code>FAIL</code><br />
+                  DKIM: <code>NONE</code><br />
+                  DMARC: <code>FAIL</code>
+                </td>
+                <td><span class="badge badge-rose">PHISHING</span></td>
+              </tr>
+              <tr>
+                <td><strong>Sample 03</strong></td>
+                <td>Cryptocurrency/Energy investment pitch mentioning prominent figures sent from a church domain.</td>
+                <td>
+                  SPF: <code>MISSING</code><br />
+                  DKIM: <code>PASS (Unaligned)</code><br />
+                  DMARC: <code>NONE</code>
+                </td>
+                <td><span class="badge badge-amber">SUSPICIOUS</span></td>
+              </tr>
+            </tbody>
+          </table>
+
+          <h3>Forensic Breakdown of Case 02 (Phishing Impersonation)</h3>
+          <p>
+            In Sample 02, the attacker attempted brand impersonation against UPS. Dissecting the raw headers revealed:
+          </p>
+          <ul>
+            <li><strong>Display Name Spoofing:</strong> The friendly name claimed "UPS Tracking Support", but the envelope sender address originated from an untrusted third-party host.</li>
+            <li><strong>Infrastructure Inconsistency:</strong> A <code>dig</code> query against the sender domain returned <code>NXDOMAIN</code>, proving the sender domain was unregistered or recently decommissioned.</li>
+            <li><strong>Psychological Urgency Lure:</strong> High artificial urgency ("Package will be returned within 24 hours") designed to prompt hasty clicking.</li>
+          </ul>
+
+          <h3>Forensic Breakdown of Case 03 (Contextual Mismatch)</h3>
+          <p>
+            In Sample 03, the technical headers passed a generic DKIM signature, but manual domain intelligence exposed that the sending organization was a religious non-profit, completely unrelated to the urgent energy investment claims within the body. This highlighted the risk of compromised legitimate mail servers.
+          </p>
+        </section>
+
+        <section class="case-content-block">
+          <h2>4. Analyst Conclusions &amp; Defensive Takeaways</h2>
+          <p>
+            A key insight gained from this project is that <strong>cryptographic authentication alone does not guarantee message benignity</strong>. While passing SPF, DKIM, and DMARC proves authorization from the sending domain, attackers frequently leverage compromised legitimate accounts or register lookalike domains with valid DNS records.
+          </p>
+          <p>
+            A comprehensive security investigation requires triangulating three pillars:
+          </p>
+          <ul>
+            <li><strong>Technical Layer:</strong> Header validation, transport security, and DNS authenticity.</li>
+            <li><strong>Infrastructure Layer:</strong> Domain age, registrar history, and reverse DNS records.</li>
+            <li><strong>Contextual &amp; Behavioral Layer:</strong> Semantic alignment between sender identity, message content, and embedded hyperlinks.</li>
+          </ul>
+        </section>
+
+        <div class="project-actions" style="margin-top: var(--space-2xl);">
+          <a href="https://github.com/SAMIHZS/FUTURE_CS_02" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" class="btn-icon"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+            View Repository on GitHub
+          </a>
+          <a href="../index.html#projects" class="btn btn-outline">Back to Portfolio</a>
+        </div>
+
+        <nav class="case-pagination" aria-label="Project Navigation">
+          <a href="vulnerability-assessment.html" class="btn btn-secondary btn-sm">← Previous: Vulnerability Assessment</a>
+          <a href="api-security-analysis.html" class="btn btn-secondary btn-sm">Next Project: API Security Analysis →</a>
+        </nav>
+      </div>
+    </article>
+  </main>
+
+  <!-- Oracle Footer (105px Tall Canvas Surface) -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-content">
+      <div style="display: flex; align-items: center; gap: var(--space-md); flex-wrap: wrap;">
+        <span class="footer-brand">Shaik Sami Hassan</span>
+        <span style="color: var(--color-hairline);">|</span>
+        <span style="font-size: 0.75rem; color: var(--color-muted);">Cybersecurity Student &bull; BCA (Hons.) 2027</span>
+      </div>
+
+      <ul class="footer-links">
+        <li><a href="../index.html" class="footer-link">Home</a></li>
+        <li><a href="../index.html#projects" class="footer-link">Projects</a></li>
+        <li><a href="../index.html#certifications" class="footer-link">Credentials</a></li>
+        <li><a href="https://github.com/SAMIHZS" class="footer-link" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/sami-hzs/" class="footer-link" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        <li><a href="../assets/resume/resume.pdf" class="footer-link" target="_blank" rel="noopener noreferrer">Resume</a></li>
+      </ul>
+
+      <div style="font-size: 0.75rem; color: var(--color-muted);">
+        &copy; <span id="currentYear">2026</span> Shaik Sami Hassan. samihzs.in
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js?v=20261208"></script>
+</body>
+</html>

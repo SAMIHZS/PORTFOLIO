@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>API Security Risk Analysis | Case Study | Shaik Sami Hassan</title>
+  <meta name="description" content="Technical case study of a read-only API security risk assessment evaluating authentication enforcement, authorization, input validation, and error handling." />
+  <link rel="canonical" href="https://samihzs.in/projects/api-security-analysis.html" />
+  <meta http-equiv="Content-Security-Policy"
+    content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self';" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="API Security Risk Analysis | Shaik Sami Hassan" />
+  <meta property="og:description" content="Read-only assessment evaluating API endpoints, token authentication, object-level access behavior, and error leakage." />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://samihzs.in/projects/api-security-analysis.html" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="../favicon.ico" />
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/images/icons/favicon-32x32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../assets/images/icons/apple-touch-icon.png" />
+  <meta name="theme-color" content="#ffffff" />
+
+  <!-- Typography: Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;350;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="../assets/css/style.css?v=20261208" />
+  <link rel="stylesheet" href="../assets/css/components.css?v=20261208" />
+  <link rel="stylesheet" href="../assets/css/responsive.css?v=20261208" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="site-header" role="banner">
+    <div class="container nav-container">
+      <a href="../index.html" class="site-logo" aria-label="Shaik Sami Hassan Portfolio Home">
+        <div class="logo-wordmark">
+          <div class="logo-brand-mark">SSH</div>
+          <div class="logo-text-group">
+            <span class="logo-title">SHAIK SAMI HASSAN</span>
+            <span class="logo-subtitle">Cybersecurity &bull; Application Security</span>
+          </div>
+        </div>
+      </a>
+
+      <nav aria-label="Main Navigation">
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="../index.html#about" class="nav-link">About</a></li>
+          <li><a href="../index.html#experience" class="nav-link">Experience</a></li>
+          <li><a href="../index.html#skills" class="nav-link">Skills</a></li>
+          <li><a href="../index.html#projects" class="nav-link active">Projects</a></li>
+          <li><a href="../index.html#certifications" class="nav-link">Credentials</a></li>
+          <li><a href="../index.html#contact" class="nav-link">Contact</a></li>
+          <li class="nav-mobile-cta">
+            <a href="../assets/resume/resume.pdf" class="btn btn-primary btn-sm" target="_blank" rel="noopener noreferrer">
+              Resume (PDF)
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="../assets/resume/resume.pdf" class="btn btn-secondary btn-sm nav-desktop-cta" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" class="btn-icon" aria-hidden="true"><path d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z"/></svg>
+          Resume
+        </a>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navMenu">
+          <div class="nav-toggle-icon">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <header class="case-study-hero">
+      <div class="container container-reading">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="../index.html">Home</a>
+          <span>/</span>
+          <a href="../index.html#projects">Projects</a>
+          <span>/</span>
+          <span aria-current="page">API Security Risk Analysis</span>
+        </nav>
+
+        <div class="hero-eyebrow">
+          API Security &bull; Application Security &bull; Postman Testing
+        </div>
+
+        <h1 class="hero-title">API Security Risk Analysis</h1>
+        <!-- Oracle Gold Rule (40x4px) -->
+        <div class="hero-eyebrow-rule" aria-hidden="true"></div>
+        <p class="hero-lead">
+          A structured, read-only application security assessment examining REST API endpoints for authentication enforcement, object-level access controls, input sanitization boundaries, and information leakage.
+        </p>
+
+        <div class="case-meta-grid">
+          <div class="case-meta-item">
+            <span class="case-meta-label">Program</span>
+            <span class="case-meta-val">Future Interns (Task 03)</span>
+          </div>
+          <div class="case-meta-item">
+            <span class="case-meta-label">Target</span>
+            <span class="case-meta-val">ReqRes Demo REST API</span>
+          </div>
+          <div class="case-meta-item">
+            <span class="case-meta-label">Primary Tool</span>
+            <span class="case-meta-val">Postman &amp; Manual Analysis</span>
+          </div>
+          <div class="case-meta-item">
+            <span class="case-meta-label">Testing Scope</span>
+            <span class="case-meta-val">Read-Only Non-Destructive</span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <article class="case-body">
+      <div class="container container-reading">
+        
+        <section class="case-content-block">
+          <h2>1. Assessment Objectives &amp; Scope</h2>
+          <p>
+            As modern web architectures transition toward decoupled microservices, Application Programming Interfaces (APIs) represent a high-value attack surface. This project focused on executing a methodical, read-only security assessment against standard REST endpoints to evaluate:
+          </p>
+          <ul>
+            <li><strong>Authentication Enforcement:</strong> Testing whether protected resources strictly reject unauthenticated requests.</li>
+            <li><strong>Object-Level Access (BOLA/IDOR Observations):</strong> Evaluating direct identifier manipulation in URI parameters.</li>
+            <li><strong>Error Handling &amp; Information Disclosure:</strong> Confirming whether unexpected HTTP methods or payloads reveal stack traces, database schema, or internal server tokens.</li>
+            <li><strong>Input Validation &amp; Payload Handling:</strong> Assessing server behavior against malformed JSON keys and unexpected types.</li>
+          </ul>
+        </section>
+
+        <section class="case-content-block">
+          <h2>2. Tooling &amp; Assessment Methodology</h2>
+          <p>
+            The evaluation was structured in <strong>Postman</strong> with organized test suites, request scripts, and assertions:
+          </p>
+          <ul>
+            <li><strong>Endpoint Reconnaissance:</strong> Mapped standard CRUD routes across collections (<code>/api/users</code>, <code>/api/login</code>, <code>/api/register</code>).</li>
+            <li><strong>Header &amp; Token Injection:</strong> Manipulated <code>Authorization: Bearer &lt;token&gt;</code> headers and evaluated server status response codes (401 Unauthorized vs 403 Forbidden).</li>
+            <li><strong>HTTP Verb Tampering:</strong> Submitted unmapped verbs (<code>HEAD</code>, <code>OPTIONS</code>, <code>PATCH</code>) to observe CORS and Allowed-Methods headers.</li>
+            <li><strong>Boundary Testing:</strong> Submitted edge-case payloads (negative IDs, oversized strings, missing mandatory schema keys).</li>
+          </ul>
+        </section>
+
+        <section class="case-content-block">
+          <h2>3. Summary of Security Observations</h2>
+          <p>
+            Testing documented six structured observations:
+          </p>
+          <table class="evidence-table">
+            <thead>
+              <tr>
+                <th>Finding ID</th>
+                <th>Assessment Area</th>
+                <th>Observed Behavior</th>
+                <th>Assigned Risk</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>F-01</strong></td>
+                <td>Authentication Enforcement</td>
+                <td>Unauthenticated requests to protected management routes correctly returned <code>400 Bad Request</code> or <code>401 Unauthorized</code>.</td>
+                <td><span class="badge badge-blue">Low</span></td>
+              </tr>
+              <tr>
+                <td><strong>F-02</strong></td>
+                <td>Authenticated Access</td>
+                <td>Supplying valid mock credentials successfully generated a session token and granted route access.</td>
+                <td><span class="badge badge-blue">Low</span></td>
+              </tr>
+              <tr>
+                <td><strong>F-03</strong></td>
+                <td>Object-Level Access (BOLA)</td>
+                <td>Sequential numeric IDs allowed predictable resource enumeration across user profiles.</td>
+                <td><span class="badge badge-neutral">Informational</span></td>
+              </tr>
+              <tr>
+                <td><strong>F-04</strong></td>
+                <td>Error Handling &amp; Leakage</td>
+                <td>Malformed payloads produced clean, generic JSON error objects without revealing debug traces or framework versions.</td>
+                <td><span class="badge badge-blue">Low</span></td>
+              </tr>
+              <tr>
+                <td><strong>F-05</strong></td>
+                <td>Security Headers</td>
+                <td>Standard CORS and caching headers were active, though advanced policy headers were partially absent.</td>
+                <td><span class="badge badge-blue">Low</span></td>
+              </tr>
+              <tr>
+                <td><strong>F-06</strong></td>
+                <td>Input Validation</td>
+                <td>Omitted mandatory fields triggered appropriate client-side validation errors without server crashes.</td>
+                <td><span class="badge badge-blue">Low</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+
+        <section class="case-content-block">
+          <h2>4. Ethical Notice &amp; Scope Enforcement</h2>
+          <p>
+            This engagement was conducted strictly under safe, read-only testing standards against a designated public demonstration API. In alignment with professional ethics:
+          </p>
+          <ul>
+            <li>No brute force or high-frequency automated fuzzing was performed.</li>
+            <li>No denial-of-service (DoS) or rate-limit saturation tests were dispatched.</li>
+            <li>No persistent modifications or disruptive payloads were attempted.</li>
+          </ul>
+        </section>
+
+        <section class="case-content-block">
+          <h2>5. Application Security Takeaways</h2>
+          <p>
+            This practical assessment deepened understanding of core OWASP API Security Top 10 vulnerabilities, demonstrating how developers must enforce:
+          </p>
+          <ul>
+            <li><strong>Strict Object Authorization:</strong> Validating that the authenticated user possesses explicit permission to view the requested record, beyond just possessing a valid session token.</li>
+            <li><strong>UUIDs vs. Sequential IDs:</strong> Using non-sequential, cryptographically strong identifiers (e.g., UUIDv4) to prevent predictable resource enumeration.</li>
+            <li><strong>Schema Validation Gateways:</strong> Enforcing API schema constraints at the gateway before routing requests to backend business logic.</li>
+          </ul>
+        </section>
+
+        <div class="project-actions" style="margin-top: var(--space-2xl);">
+          <a href="https://github.com/SAMIHZS/FUTURE_CS_03" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" class="btn-icon"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+            View Repository on GitHub
+          </a>
+          <a href="../index.html#projects" class="btn btn-outline">Back to Portfolio</a>
+        </div>
+
+        <nav class="case-pagination" aria-label="Project Navigation">
+          <a href="email-security-analysis.html" class="btn btn-secondary btn-sm">← Previous: Email Security Analysis</a>
+          <a href="sih2026.html" class="btn btn-secondary btn-sm">Next Project: SIH 2026 Browser Assistant →</a>
+        </nav>
+      </div>
+    </article>
+  </main>
+
+  <!-- Oracle Footer (105px Tall Canvas Surface) -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-content">
+      <div style="display: flex; align-items: center; gap: var(--space-md); flex-wrap: wrap;">
+        <span class="footer-brand">Shaik Sami Hassan</span>
+        <span style="color: var(--color-hairline);">|</span>
+        <span style="font-size: 0.75rem; color: var(--color-muted);">Cybersecurity Student &bull; BCA (Hons.) 2027</span>
+      </div>
+
+      <ul class="footer-links">
+        <li><a href="../index.html" class="footer-link">Home</a></li>
+        <li><a href="../index.html#projects" class="footer-link">Projects</a></li>
+        <li><a href="../index.html#certifications" class="footer-link">Credentials</a></li>
+        <li><a href="https://github.com/SAMIHZS" class="footer-link" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/sami-hzs/" class="footer-link" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        <li><a href="../assets/resume/resume.pdf" class="footer-link" target="_blank" rel="noopener noreferrer">Resume</a></li>
+      </ul>
+
+      <div style="font-size: 0.75rem; color: var(--color-muted);">
+        &copy; <span id="currentYear">2026</span> Shaik Sami Hassan. samihzs.in
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js?v=20261208"></script>
+</body>
+</html>

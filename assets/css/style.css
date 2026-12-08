@@ -1,89 +1,448 @@
-/* ============================================================
-   PORTFOLIO – style.css
-   Custom animations, cyber-themed polish, and utility classes
-   not easily handled by Tailwind CSS alone.
-   ============================================================ */
+/* ==========================================================================
+   SHAIK SAMI HASSAN — CYBERSECURITY PORTFOLIO
+   Design System & Base Stylesheet — Oracle Web System Edition
+   Architecture: 6-Rung Warm Neutral Ladder + Georgia Display Serif +
+   Inter Sans (350/800 Contrast) + Action Charcoal + Pure Tonal Elevation
+   ========================================================================== */
 
-/* Smooth Scrolling */
+/* --------------------------------------------------------------------------
+   1. Design Tokens (CSS Variables)
+   -------------------------------------------------------------------------- */
+:root {
+  /* Brand & Signature Restraint */
+  --color-brand-mark: #c74634;             /* Oracle Red: Wordmark and ONLY wordmark */
+  --color-primary: #312d2a;                /* Action Charcoal: every primary action */
+  --color-primary-pressed: #47423e;        /* Action Charcoal active/pressed */
+  --color-on-primary: #ffffff;             /* Text on filled action / inverted bands */
+
+  /* Ornament & Indicator */
+  --color-accent-gold: #f0cc71;            /* 40x4px gold bar under hero headline */
+  --color-accent-gold-soft: #f7e0a1;       /* 5px sub-navigation active indicator */
+
+  /* The Six-Rung Warm Neutral Ladder */
+  --color-canvas: #ffffff;                 /* Rung 0: Masthead, footer, cards, bright bands */
+  --color-canvas-soft: #fbf9f8;            /* Rung 1: Primary product section fill */
+  --color-canvas-tint: #f5f4f2;            /* Rung 2: Supporting sections & contact hero */
+  --color-canvas-warm: #f1efed;            /* Rung 3: Hero band & corporate index warmth */
+  --color-hairline: #e4e1dd;               /* Rung 4: 1px border for tiles and cards */
+  --color-ink-deep: #211e1c;               /* Rung 5: Dark sub-nav & inverted bands */
+
+  /* Chrome Dividers & Borders */
+  --color-divider: #e9e7e4;                /* 2px vertical rule for channel columns */
+  --color-field-border: #d4cfca;           /* 1px border around search & text inputs */
+
+  /* Text & Affordance */
+  --color-ink: #161513;                    /* All headings & body copy (warm near-black) */
+  --color-body-strong: #161513;            /* Emphasized running copy */
+  --color-body: #161513;                   /* Running text */
+  --color-muted: #57534e;                  /* Subheadings, meta labels, secondary info */
+  --color-muted-soft: #78716c;             /* Captions, dates, fine print */
+  --color-link: #006b8f;                   /* Inline link (deep teal-blue, no underline) */
+
+  /* Semantic Feedback */
+  --color-focus: #227e9e;                  /* Focus ring */
+  --color-error: #d63b25;                  /* Error text and state */
+  --color-disabled-ink: #aea8a2;           /* Disabled label */
+
+  /* Chromatic Band Colours (Whole-band scale only) */
+  --color-band-teal: #d6e5e5;              /* Pale teal strip (120-160px) */
+  --color-band-forest: #33553c;            /* Deep forest green band (white text) */
+
+  /* Typography Families */
+  --font-serif: Georgia, "Times New Roman", Times, serif;
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-mono: Consolas, "JetBrains Mono", "Courier New", Courier, monospace;
+
+  /* Typography Tokens: Georgia Display */
+  --font-display-serif-xl: 400 clamp(2.5rem, 4.5vw, 3.5rem) / 1.2 var(--font-serif);
+  --font-display-serif-lg: 400 clamp(2rem, 3.5vw, 2.5rem) / 1.2 var(--font-serif);
+  --font-display-serif-md: 400 clamp(1.75rem, 2.8vw, 2.25rem) / 1.2 var(--font-serif);
+
+  /* Typography Tokens: Sans Section Headings (Weight 800) */
+  --font-heading-xl: 800 1.75rem / 1.2 var(--font-sans);
+  --font-heading-lg: 800 1.5rem / 1.2 var(--font-sans);
+  --font-heading-md: 800 1.25rem / 1.2 var(--font-sans);
+  --font-heading-sm: 800 1.125rem / 1.2 var(--font-sans);
+
+  /* Typography Tokens: Body (Weight 350/400) */
+  --font-lead: 400 clamp(1.125rem, 1.8vw, 1.5rem) / 1.4 var(--font-sans);
+  --font-body: 400 1rem / 1.4 var(--font-sans);
+  --font-body-loose: 350 1rem / 1.5 var(--font-sans);
+  --font-body-strong: 700 1rem / 1.4 var(--font-sans);
+  --font-label: 500 0.875rem / 1.2 var(--font-sans);
+  --font-label-strong: 600 0.875rem / 1.4 var(--font-sans);
+  --font-caption: 400 0.75rem / 1.6 var(--font-sans);
+
+  /* Spacing Scale (Oracle 8px Rhythm System) */
+  --space-xs: 10px;
+  --space-sm: 12px;
+  --space-md: 16px;
+  --space-lg: 18px;
+  --space-xl: 20px;
+  --space-xxl: 24px;
+  --space-xxxl: 32px;
+  --space-section: 48px;
+  --space-gutter: 72px;
+
+  /* Backward Compatibility Spacing Aliases */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-24: 96px;
+
+  /* Layout Containers */
+  --container-outer-max: 1440px;
+  --container-context-max: 1200px;
+  --container-max: 1200px;
+  --container-narrow: 920px;
+  --container-reading: 760px;
+
+  /* Heights */
+  --header-height: 70px;
+  --footer-height: 96px;
+
+  /* Shapes (Strict Oracle Border Radius Scale) */
+  --radius-none: 0px;                      /* Bands, sections, masthead, subnav, footer */
+  --radius-xs: 4px;                        /* Every button & anchor button */
+  --radius-sm: 6px;                        /* Masthead search field & inputs */
+  --radius-md: 8px;                        /* Product cards, media frames */
+  --radius-lg: 12px;                       /* Navigation tiles */
+  --radius-xl: 15px;                       /* Corporate index content cards */
+  --radius-full: 9999px;                   /* Circular video play control only */
+  --radius-pill: 4px;                      /* Clean angular tags, strictly conforming */
+
+  /* Elevation (NO SHADOWS AT ALL IN ORACLE SYSTEM) */
+  --shadow-none: none;
+  --shadow-subtle: none;
+  --shadow-hover: none;
+  --shadow-dark: none;
+
+  /* Transitions */
+  --transition-fast: 140ms ease-out;
+  --transition-base: 220ms ease-out;
+
+  /* Compatibility Mapping */
+  --bg-primary: var(--color-canvas);
+  --bg-secondary: var(--color-canvas-soft);
+  --bg-tertiary: var(--color-canvas-tint);
+  --surface-card: var(--color-canvas);
+  --surface-card-hover: var(--color-canvas-warm);
+  --surface-elevated: var(--color-canvas-soft);
+  --surface-overlay: rgba(255, 255, 255, 0.98);
+  --border-subtle: var(--color-hairline);
+  --border-muted: var(--color-hairline);
+  --border-card: var(--color-hairline);
+  --border-card-hover: var(--color-field-border);
+  --text-primary: var(--color-ink);
+  --text-secondary: var(--color-ink);
+  --text-muted: var(--color-muted);
+  --text-dim: var(--color-muted-soft);
+  --accent-blue: var(--color-link);
+  --accent-rose: var(--color-error);
+  --accent-emerald: #1f6f50;
+}
+
+/* --------------------------------------------------------------------------
+   2. Modern Reset & Universal Letter-Spacing Rule
+   -------------------------------------------------------------------------- */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  letter-spacing: 0 !important; /* Oracle strict rule: letter-spacing is zero on every role without exception */
+  box-shadow: none !important;  /* Oracle strict rule: NO shadows anywhere in the system */
+}
+
 html {
-    scroll-behavior: smooth;
+  font-size: 16px;
+  scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--header-height) + 20px);
+  -webkit-text-size-adjust: 100%;
 }
 
 body {
-    overflow-x: hidden;
+  background-color: var(--color-canvas-soft);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-weight: 400;
+  line-height: 1.4;
+  overflow-x: hidden;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
-/* 
-  Cyber-Themed Secure Network Grid 
-  Adding an animated scroll effect to the background grid
-*/
-.grid-bg {
-    background-image: 
-        linear-gradient(to right, rgba(140, 144, 159, 0.05) 1px, transparent 1px),
-        linear-gradient(to bottom, rgba(140, 144, 159, 0.05) 1px, transparent 1px);
-    background-size: 40px 40px;
-    animation: gridMove 20s linear infinite;
+/* Oracle Topographic Pattern Hero Background Overlay */
+.hero-band-pattern {
+  position: relative;
 }
 
-@keyframes gridMove {
-    0% {
-        background-position: 0 0;
-    }
-    100% {
-        background-position: 40px 40px;
-    }
+.hero-band-pattern::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image: 
+    radial-gradient(ellipse at 80% 20%, rgba(22, 21, 19, 0.035) 0%, transparent 60%),
+    linear-gradient(to right, rgba(22, 21, 19, 0.02) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(22, 21, 19, 0.02) 1px, transparent 1px);
+  background-size: 100% 100%, 48px 48px, 48px 48px;
+  pointer-events: none;
+  z-index: 0;
 }
 
-/* Scroll Reveal Animations */
-.reveal {
-    opacity: 0;
-    transform: translateY(30px);
-    transition: all 0.8s cubic-bezier(0.5, 0, 0, 1);
+/* --------------------------------------------------------------------------
+   3. Focus & Selection States
+   -------------------------------------------------------------------------- */
+:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 2px;
+  border-radius: var(--radius-xs);
 }
 
-.reveal.active {
-    opacity: 1;
-    transform: translateY(0);
+::selection {
+  background-color: var(--color-primary);
+  color: var(--color-on-primary);
 }
 
-/* Terminal Typing Accent */
-.typing-cursor::after {
-    content: '_';
-    animation: blink 1s step-end infinite;
+/* --------------------------------------------------------------------------
+   4. Typography Hierarchy
+   -------------------------------------------------------------------------- */
+/* Display Serif Register (Georgia, Weight 400, Line-Height 1.2) */
+h1, .hero-title, .case-study-title {
+  color: var(--color-ink);
+  font-family: var(--font-serif);
+  font-weight: 400;
+  line-height: 1.2;
 }
 
-@keyframes blink {
-    0%, 100% { opacity: 1; }
-    50% { opacity: 0; }
+h1 {
+  font-size: clamp(2.25rem, 4.5vw, 3.5rem);
 }
 
-/* Active Nav Link Styling */
-.nav-link.active {
-    color: #adc6ff; /* primary */
-    font-weight: 600;
+/* Section Headings (Sans, Weight 800 Extreme Jump, Line-Height 1.2) */
+h2, .section-title {
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-weight: 800;
+  font-size: clamp(1.75rem, 3.2vw, 2.25rem);
+  line-height: 1.2;
+  margin-bottom: var(--space-lg);
 }
 
-/* Mobile Nav Menu Transitions */
-#navMenu {
-    transition: max-height 0.3s ease-in-out, opacity 0.3s ease-in-out;
-    overflow: hidden;
+h3 {
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-weight: 800;
+  font-size: clamp(1.25rem, 2.2vw, 1.5rem);
+  line-height: 1.2;
+  margin-bottom: var(--space-md);
 }
 
-@media (max-width: 768px) {
-    #navMenu:not(.open) {
-        max-height: 0;
-        opacity: 0;
-        pointer-events: none;
-    }
-    #navMenu.open {
-        max-height: 400px;
-        opacity: 1;
-        pointer-events: auto;
-    }
+h4 {
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-weight: 800;
+  font-size: 1.125rem;
+  line-height: 1.2;
 }
 
-/* Certificate Zoom functionality */
-.cert-zoom {
-    transform: scale(1.5);
-    cursor: zoom-out !important;
+h5, h6 {
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-weight: 800;
+  font-size: 1rem;
+  line-height: 1.2;
+}
+
+/* Running Copy (Inter, Weight 350 / 400, Line-Height 1.4 to 1.5) */
+p {
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-weight: 400;
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+p.lead, .hero-lead {
+  font-family: var(--font-sans);
+  font-weight: 400;
+  font-size: clamp(1.125rem, 1.8vw, 1.5rem);
+  line-height: 1.4;
+  color: var(--color-ink);
+}
+
+small, .text-sm {
+  font-size: 0.875rem;
+  line-height: 1.4;
+}
+
+.text-xs {
+  font-size: 0.75rem;
+  line-height: 1.5;
+}
+
+.font-mono {
+  font-family: var(--font-mono);
+}
+
+/* Link Styling: Deep Teal-Blue, No Underline */
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: color var(--transition-fast);
+}
+
+.text-link, a.inline-link {
+  color: var(--color-link);
+  text-decoration: none;
+  font-weight: 400;
+}
+
+.text-link:hover, a.inline-link:hover {
+  text-decoration: none;
+  color: #00506c;
+}
+
+/* --------------------------------------------------------------------------
+   5. Oracle Full-Bleed Section Ladder Scaffolding
+   -------------------------------------------------------------------------- */
+.section {
+  width: 100%;
+  padding-top: var(--space-section);
+  padding-bottom: var(--space-section);
+  position: relative;
+  border-radius: var(--radius-none);
+}
+
+/* The Four Neutral Ladder Section Classes */
+.section-band-white {
+  background-color: var(--color-canvas);
+  color: var(--color-ink);
+}
+
+.section-band-soft {
+  background-color: var(--color-canvas-soft);
+  color: var(--color-ink);
+}
+
+.section-band-tint {
+  background-color: var(--color-canvas-tint);
+  color: var(--color-ink);
+}
+
+.section-band-warm {
+  background-color: var(--color-canvas-warm);
+  color: var(--color-ink);
+}
+
+/* Chromatic Band Classes */
+.section-band-teal {
+  background-color: var(--color-band-teal);
+  color: var(--color-ink);
+}
+
+.section-band-forest {
+  background-color: var(--color-band-forest);
+  color: var(--color-on-primary);
+}
+
+.section-band-forest h1,
+.section-band-forest h2,
+.section-band-forest h3,
+.section-band-forest h4,
+.section-band-forest p,
+.section-band-forest .section-title {
+  color: var(--color-on-primary);
+}
+
+/* Layout Containers */
+.container {
+  width: 100%;
+  max-width: var(--container-context-max);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: clamp(1.25rem, 4vw, var(--space-gutter));
+  padding-right: clamp(1.25rem, 4vw, var(--space-gutter));
+  position: relative;
+  z-index: 1;
+}
+
+.container-narrow {
+  max-width: var(--container-narrow);
+}
+
+.container-reading {
+  max-width: var(--container-reading);
+}
+
+.section-header {
+  margin-bottom: var(--space-xxxl);
+}
+
+.section-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-family: var(--font-sans);
+  font-size: 0.8125rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--color-primary);
+  margin-bottom: var(--space-sm);
+}
+
+.section-description {
+  max-width: 760px;
+  color: var(--color-muted);
+  font-size: 1.0625rem;
+  line-height: 1.5;
+}
+
+/* --------------------------------------------------------------------------
+   6. Accessibility & Reduced Motion
+   -------------------------------------------------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+
+.skip-link {
+  position: absolute;
+  top: -60px;
+  left: 20px;
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  padding: 10px 16px;
+  z-index: 1000;
+  font-weight: 500;
+  border-radius: var(--radius-xs);
+  transition: top var(--transition-fast);
+}
+
+.skip-link:focus {
+  top: 16px;
 }

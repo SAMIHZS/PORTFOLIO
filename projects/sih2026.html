@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy-Preserving Browser AI Assistant (SIH 2026) | Case Study | Shaik Sami Hassan</title>
+  <meta name="description" content="Technical case study of SIH26171: A Chrome MV3 privacy-preserving browser AI assistant with on-device computer vision redaction, local OCR, and an authoritative action firewall." />
+  <link rel="canonical" href="https://samihzs.in/projects/sih2026.html" />
+  <meta http-equiv="Content-Security-Policy"
+    content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self';" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Privacy-Preserving Browser AI Assistant (SIH 2026) | Shaik Sami Hassan" />
+  <meta property="og:description" content="A Chrome MV3 privacy-preserving browser AI assistant featuring client-side face blurring, local OCR text extraction, PII tokenization, and bounded action validation." />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://samihzs.in/projects/sih2026.html" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="../favicon.ico" />
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/images/icons/favicon-32x32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../assets/images/icons/apple-touch-icon.png" />
+  <meta name="theme-color" content="#ffffff" />
+
+  <!-- Typography: Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;350;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="../assets/css/style.css?v=20261208" />
+  <link rel="stylesheet" href="../assets/css/components.css?v=20261208" />
+  <link rel="stylesheet" href="../assets/css/responsive.css?v=20261208" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="site-header" role="banner">
+    <div class="container nav-container">
+      <a href="../index.html" class="site-logo" aria-label="Shaik Sami Hassan Portfolio Home">
+        <div class="logo-wordmark">
+          <div class="logo-brand-mark">SSH</div>
+          <div class="logo-text-group">
+            <span class="logo-title">SHAIK SAMI HASSAN</span>
+            <span class="logo-subtitle">Cybersecurity &bull; Application Security</span>
+          </div>
+        </div>
+      </a>
+
+      <nav aria-label="Main Navigation">
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="../index.html#about" class="nav-link">About</a></li>
+          <li><a href="../index.html#experience" class="nav-link">Experience</a></li>
+          <li><a href="../index.html#skills" class="nav-link">Skills</a></li>
+          <li><a href="../index.html#projects" class="nav-link active">Projects</a></li>
+          <li><a href="../index.html#certifications" class="nav-link">Credentials</a></li>
+          <li><a href="../index.html#contact" class="nav-link">Contact</a></li>
+          <li class="nav-mobile-cta">
+            <a href="../assets/resume/resume.pdf" class="btn btn-primary btn-sm" target="_blank" rel="noopener noreferrer">
+              Resume (PDF)
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="../assets/resume/resume.pdf" class="btn btn-secondary btn-sm nav-desktop-cta" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" class="btn-icon" aria-hidden="true"><path d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z"/></svg>
+          Resume
+        </a>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navMenu">
+          <div class="nav-toggle-icon">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Case Study Hero -->
+    <header class="case-study-hero">
+      <div class="container container-reading">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="../index.html">Home</a>
+          <span>/</span>
+          <a href="../index.html#projects">Projects</a>
+          <span>/</span>
+          <span aria-current="page">SIH 2026: Privacy-Preserving Browser AI</span>
+        </nav>
+
+        <div class="hero-eyebrow">
+          AI Security &bull; Privacy Engineering &bull; Browser Security
+        </div>
+
+        <h1 class="hero-title">Privacy-Preserving Browser AI Assistant</h1>
+        <!-- Oracle Gold Rule (40x4px) -->
+        <div class="hero-eyebrow-rule" aria-hidden="true"></div>
+        <p class="hero-lead">
+          A secure browser assistant built on Chrome Manifest V3 that performs sensitive visual processing locally, sanitizes context before cloud transmission, and executes bounded browser actions behind an authoritative firewall.
+        </p>
+
+        <div class="case-meta-grid">
+          <div class="case-meta-item">
+            <span class="case-meta-label">Project Status</span>
+            <span class="case-meta-val"><span class="badge badge-emerald">Official SIH 2026 Submission</span></span>
+          </div>
+          <div class="case-meta-item">
+            <span class="case-meta-label">My Role</span>
+            <span class="case-meta-val">Team Leader &amp; Primary Developer</span>
+          </div>
+          <div class="case-meta-item">
+            <span class="case-meta-label">Platform</span>
+            <span class="case-meta-val">Chrome Manifest V3 (MV3)</span>
+          </div>
+          <div class="case-meta-item">
+            <span class="case-meta-label">Test Suite</span>
+            <span class="case-meta-val">200/200 Automated Tests (100% Pass)</span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Case Study Content -->
+    <article class="case-body">
+      <div class="container container-reading">
+        
+        <!-- Section 1: Overview & Problem -->
+        <section class="case-content-block">
+          <h2>1. Problem Statement &amp; Threat Model</h2>
+          <p>
+            Autonomous browser agents promise helpful workflow automation by observing user screens and executing actions. However, conventional browser agent architectures introduce two catastrophic security and privacy vulnerabilities:
+          </p>
+          <ul>
+            <li>
+              <strong>Severe Data Leakage:</strong> Modern browser agents capture raw viewport screenshots and full DOM trees, sending them directly to cloud LLM APIs. These payloads routinely expose passwords, medical portals, banking details, personal communications, and sensitive photos to third-party model providers.
+            </li>
+            <li>
+              <strong>Unrestricted Browser Automation:</strong> Conventional agents request unbounded execution privileges—running arbitrary JavaScript evaluation (<code>eval</code>, <code>executeScript</code>), generating dynamic CSS/XPath selectors, or dispatching uncontrolled network requests. A hallucinated or prompt-injected model can execute unauthorized transactions or hijack sessions.
+            </li>
+          </ul>
+        </section>
+
+        <!-- Section 2: Solution Architecture -->
+        <section class="case-content-block">
+          <h2>2. System Architecture &amp; Privacy Boundary</h2>
+          <p>
+            To address these threats, the assistant creates a strict device-local privacy and safety barrier inside Google Chrome using an isolated <strong>Chrome Offscreen Document</strong> and an authoritative <strong>Service Worker Action Firewall</strong>.
+          </p>
+
+          <pre class="arch-diagram" aria-label="System Architecture Flow">
+PAGE (DOM)
+  │
+  ▼
+DOM PERCEPTION (Extract interactive layout &amp; geometry)
+  │
+  ▼
+LOCAL CV &amp; OCR (MediaPipe BlazeFace + Tesseract.js inside Offscreen WASM)
+  │
+  ▼
+PII DETECTION &amp; SANITIZATION (Regex + DOM token replacement: [EMAIL REDACTED])
+  │
+  ▼
+SANITIZED CONTEXT (Only sanitized text and masked canvas sent to cloud model)
+  │
+  ▼
+MODEL PROVIDER (Gemini / Groq / OpenRouter / Local Model Adapter)
+  │
+  ▼
+STRUCTURED INTENT (Returns grounded element ID, e.g. "el_4", not arbitrary selectors)
+  │
+  ▼
+ACTION FIREWALL (Validates freshness, allowlisted action, non-sensitive target)
+  │
+  ▼
+BOUNDED EXECUTION (Synthetic events: max 5 steps, 30s timeout, re-observe per step)
+          </pre>
+
+          <h3>Strict Privacy Boundary Separation</h3>
+          <table class="evidence-table">
+            <thead>
+              <tr>
+                <th>Tier</th>
+                <th>Data Processed</th>
+                <th>Location &amp; Enforcement</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Local (On-Device)</strong></td>
+                <td>Raw screenshots, face detection, WebAssembly OCR, PII pattern matching, and canvas pixel manipulation.</td>
+                <td>Isolated Chrome Offscreen Document. Never leaves device memory.</td>
+              </tr>
+              <tr>
+                <td><strong>Transmitted (Cloud Model)</strong></td>
+                <td>Sanitized text tokens, PII category placeholders (<code>[EMAIL REDACTED]</code>), and locally redacted imagery.</td>
+                <td>Configured Model Provider API over TLS.</td>
+              </tr>
+              <tr>
+                <td><strong>Strictly Prohibited</strong></td>
+                <td>Unredacted screenshots, plain passwords, credit card digits, session cookies, raw auth tokens.</td>
+                <td>Enforced via Content Script filters and offscreen canvas redaction.</td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+
+        <!-- Section 3: Safety Firewall -->
+        <section class="case-content-block">
+          <h2>3. The Authoritative Action Firewall</h2>
+          <p>
+            Instead of allowing the language model to execute arbitrary code or generate raw XPath expressions, all interactions must pass through an authoritative validation firewall:
+          </p>
+          <ul>
+            <li><strong>Page-Owned Element Registry:</strong> Interactive elements are indexed client-side into monotonic IDs (<code>el_1</code>, <code>el_2</code>). The model can only reference registered IDs, preventing CSS/XPath injection attacks.</li>
+            <li><strong>Allowlisted Actions:</strong> The execution runtime accepts strictly three operations: <code>click</code>, <code>type</code>, and <code>scroll</code>. Dynamic code evaluation (<code>eval</code>, <code>new Function</code>, <code>chrome.scripting.executeScript</code>) is completely barred.</li>
+            <li><strong>Generation-Bound Staleness Invalidation:</strong> Perception state is stamped with a monotonic generation ID. If the user navigates, opens a dialog, or modifies the page, active perception tokens become stale instantly, failing closed.</li>
+            <li><strong>Bounded Multi-Step Guardrails:</strong> Automated transactions are hard-limited to 5 steps, with a 30-second ceiling, mandatory 150ms DOM settle re-observation between steps, and automatic loop detection (<code>LOOP_DETECTED</code>).</li>
+          </ul>
+        </section>
+
+        <!-- Section 4: My Contributions -->
+        <section class="case-content-block">
+          <h2>4. Personal Technical Contributions</h2>
+          <p>
+            As the Team Leader and primary developer, I spearheaded the technical design and authored the core modules documented in the repository:
+          </p>
+          <ul>
+            <li>Architected the Chrome Manifest V3 service worker and offscreen document message-passing pipeline.</li>
+            <li>Integrated client-side WebAssembly runtimes for MediaPipe BlazeFace (face blurring) and Tesseract.js (local OCR on redacted canvases).</li>
+            <li>Authored the PII tokenization engine and regex rules sanitizing context before model dispatch.</li>
+            <li>Implemented the <code>ElementRegistry</code> and action firewall ensuring fail-safe browser automation.</li>
+            <li>Designed and executed the test suite spanning 200 automated tests (<code>P1&ndash;P200</code>).</li>
+          </ul>
+        </section>
+
+        <!-- Section 5: Empirical Verification -->
+        <section class="case-content-block">
+          <h2>5. Testing &amp; Verification Results</h2>
+          <p>
+            The project repository documents extensive empirical verification:
+          </p>
+          <table class="evidence-table">
+            <thead>
+              <tr>
+                <th>Verification Category</th>
+                <th>Documented Result</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Automated Test Suite (P1–P200)</td>
+                <td>200 passed, 0 failed (100% pass rate)</td>
+                <td><span class="badge badge-emerald">Verified</span></td>
+              </tr>
+              <tr>
+                <td>Raw Screenshot Leak Audit</td>
+                <td>0 unredacted images transmitted to network</td>
+                <td><span class="badge badge-emerald">Zero Leaks</span></td>
+              </tr>
+              <tr>
+                <td>Raw OCR Text Leak Audit</td>
+                <td>0 unmasked sensitive text strings leaked</td>
+                <td><span class="badge badge-emerald">Zero Leaks</span></td>
+              </tr>
+              <tr>
+                <td>API Key / Header Leak Audit</td>
+                <td>0 credential leaks in network logs</td>
+                <td><span class="badge badge-emerald">Zero Leaks</span></td>
+              </tr>
+              <tr>
+                <td>Arbitrary Action Execution Attempts</td>
+                <td>Blocked by Action Firewall (Fail-closed)</td>
+                <td><span class="badge badge-emerald">Enforced</span></td>
+              </tr>
+            </tbody>
+          </table>
+          <p><small class="text-xs text-muted">*Note: Results reflect automated test harness executions documented within the project repository.</small></p>
+        </section>
+
+        <!-- Section 6: Limitations & Lessons -->
+        <section class="case-content-block">
+          <h2>6. Known Limitations &amp; Security Takeaways</h2>
+          <ul>
+            <li><strong>WASM Cold Start:</strong> Initializing Tesseract WebAssembly in the Offscreen document requires ~2.9 seconds on cold start. Subsequent warm inferences complete in ~61ms.</li>
+            <li><strong>Cross-Origin Iframes:</strong> Cross-origin iframes remain untracked by the element registry to respect browser cross-origin boundaries.</li>
+            <li><strong>Cloud Model Trust:</strong> While context is sanitized and faces/PII are redacted, ultimate reasoning is delegated to external providers unless a local WebGPU model is configured.</li>
+          </ul>
+        </section>
+
+        <!-- Case Actions & Pagination -->
+        <div class="project-actions" style="margin-top: var(--space-2xl);">
+          <a href="https://github.com/SAMIHZS/SIH2026" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" class="btn-icon"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+            View Repository on GitHub
+          </a>
+          <a href="../index.html#projects" class="btn btn-outline">Back to Portfolio</a>
+        </div>
+
+        <nav class="case-pagination" aria-label="Project Navigation">
+          <a href="../index.html#projects" class="btn btn-outline btn-sm">← All Projects</a>
+          <a href="vulnerability-assessment.html" class="btn btn-secondary btn-sm">Next Project: Vulnerability Assessment →</a>
+        </nav>
+      </div>
+    </article>
+  </main>
+
+  <!-- Oracle Footer (105px Tall Canvas Surface) -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-content">
+      <div style="display: flex; align-items: center; gap: var(--space-md); flex-wrap: wrap;">
+        <span class="footer-brand">Shaik Sami Hassan</span>
+        <span style="color: var(--color-hairline);">|</span>
+        <span style="font-size: 0.75rem; color: var(--color-muted);">Cybersecurity Student &bull; BCA (Hons.) 2027</span>
+      </div>
+
+      <ul class="footer-links">
+        <li><a href="../index.html" class="footer-link">Home</a></li>
+        <li><a href="../index.html#projects" class="footer-link">Projects</a></li>
+        <li><a href="../index.html#certifications" class="footer-link">Credentials</a></li>
+        <li><a href="https://github.com/SAMIHZS" class="footer-link" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/sami-hzs/" class="footer-link" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        <li><a href="../assets/resume/resume.pdf" class="footer-link" target="_blank" rel="noopener noreferrer">Resume</a></li>
+      </ul>
+
+      <div style="font-size: 0.75rem; color: var(--color-muted);">
+        &copy; <span id="currentYear">2026</span> Shaik Sami Hassan. samihzs.in
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js?v=20261208"></script>
+</body>
+</html>

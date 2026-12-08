@@ -16,50 +16,59 @@ The single-page portfolio is neatly organized into the following segments:
 - **Projects:** Interactive list of curated open-source projects with active GitHub repository links.
 - **Certifications:** Interactive lightbox gallery showcasing professional security achievements.
 - **Achievements:** Academic highlights, hackathons, and TryHackMe platform status.
-- **Contact:** Clean, functional contact options including LinkedIn, GitHub, email, and mobile.
+- **Contact:** Clean, functional contact options including LinkedIn, GitHub, and email.
 
 ---
 
 ## 🛠️ Tech Stack
-* **HTML5:** Semantic architecture with modern SEO integration.
-* **CSS3:** Vanilla Custom CSS paired with Tailwind CSS via CDN for rapid, responsive UI development.
-* **JavaScript (ES6):** Interactivity, custom scroll-reveal animations, and lightbox gallery control.
-* **Hosting Platform:** GitHub Pages with a custom domain setup.
+* **HTML5:** Clean, accessible semantic architecture with complete SEO, Open Graph, and Twitter metadata.
+* **Vanilla CSS3:** 100% bespoke design system without any CSS frameworks or runtime CDN bloat (`style.css`, `components.css`, `responsive.css`).
+* **Vanilla JavaScript (ES6+):** Zero-dependency interactive logic (`assets/js/main.js`) handling accessible navigation, scroll spy, live email copy, and a responsive certificate lightbox modal.
+* **Hosting Platform:** GitHub Pages with custom domain routing (`samihzs.in`).
 
 ---
 
 ## ✨ Features
-* **Fully Responsive Design:** Tailored with mobile-first break points for seamless rendering across smartphones, tablets, and desktops.
-* **Recruiter-Friendly UI:** Modern, readable, cybersecurity-themed dark-mode UI with high contrast and smooth micro-animations.
-* **Interactive Certification Lightbox:** Click-to-zoom certification showcase with intuitive keyboard/mobile swipe control.
-* **Dynamic TryHackMe Badge:** Integration of a live platform status badge highlighting current room accomplishments.
-* **Resume Download:** Easily accessible View/Download buttons for direct resume access.
-* **SEO & Meta Optimized:** Standard semantic tags, custom favicon, complete Open Graph, and Twitter Card support for maximum search engine discoverability.
+* **Zero Frameworks & Zero CDN Bloat:** High performance, instant loading, fully compliant with strict CSP and offline viewing.
+* **Refined Dark Architecture:** Minimalist, charcoal-palette aesthetic inspired by high-end design (`raifkaya.nl`), avoiding neon stereotypes.
+* **Recruiter-Focused Positioning:** Accurate, evidence-backed representation as a *Cybersecurity Student & Enthusiast*.
+* **Dedicated Case-Study Pages:** Deep-dive case studies for 4 featured security projects with architectures, findings, and technical verification.
+* **Interactive Accessible Lightbox:** Full-screen modal for 12 extracted and verified certificate credentials with zoom and arrow/touch navigation.
+* **Responsible SARA AI Privacy:** Strict preservation of personal project boundaries without leaking internal workflows or models.
+* **Bulletproof Responsiveness:** Tested and verified across 360px, 390px, 768px, 1024px, and 1440px+ viewport widths.
 
 ---
 
 ## 🌟 Project Structure
 ```text
 PORTFOLIO/
-├── index.html                  # Main single-page application entry point
-├── robots.txt                  # Production-ready search engine instructions
-├── sitemap.xml                 # XML Sitemap for search engines
+├── index.html                  # Reconstructed homepage
+├── 404.html                    # Custom branded 404 error page
+├── robots.txt                  # Production search engine instructions
+├── sitemap.xml                 # XML Sitemap with all routes
 ├── CNAME                       # Custom domain routing (samihzs.in)
+├── favicon.ico                 # Multi-resolution root favicon
 │
-├── assets/                     # Static assets directory
+├── projects/                   # Dedicated Project Case Studies
+│   ├── sih2026.html            # SIH 2026 Privacy-Preserving Browser AI Assistant
+│   ├── vulnerability-assessment.html # Website Security Assessment (Future Interns CS-01)
+│   ├── email-security-analysis.html  # Email Forensics & Phishing (Future Interns CS-02)
+│   └── api-security-analysis.html    # API Security Risk Analysis (Future Interns CS-03)
+│
+├── assets/                     # Production static assets
 │   ├── css/
-│   │   └── style.css           # Custom styles & overrides
+│   │   ├── style.css           # Tokens, reset, base typography & utility classes
+│   │   ├── components.css      # Header, cards, timeline, skills, case-study styles
+│   │   └── responsive.css      # Viewport media queries & mobile drawer navigation
 │   ├── js/
-│   │   └── script.js           # Lightweight dynamic animations & gallery logic
+│   │   └── main.js             # Mobile menu, scroll spy, modal, email copy
 │   ├── images/
-│   │   ├── certifications/     # Verified certification credential images
-│   │   └── previews/           # Page preview screenshots for SEO OG cards
+│   │   ├── certifications/     # 12 verified credentials (WebP + high-res JPEG)
+│   │   ├── profile/            # Profile photo
+│   │   └── icons/              # Favicon and device icons
 │   └── resume/
 │       └── resume.pdf          # Professional candidate resume
-│
-├── sections/                   # Legacy modular HTML archive components
-├── scripts/                    # Automation and validation utilities
-└── archive/                    # Archived scratchpads and legacy scripts
+└── .gitignore                  # Git hygiene and sensitive file exclusion
 ```
 
 ---

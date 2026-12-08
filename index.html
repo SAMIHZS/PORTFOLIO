@@ -1,1243 +1,1518 @@
 <!DOCTYPE html>
-<html class="dark" lang="en">
+<html lang="en">
 
 <head>
-        <meta charset="utf-8" />
-        <meta content="width=device-width, initial-scale=1.0" name="viewport" />
-        <title>Shaik Sami Hassan | Cyber Security Intern | Portfolio</title>
-        <meta name="description"
-                content="Cybersecurity portfolio of Shaik Sami Hassan. Cyber Security Intern, BCA student, VAPT learner, and aspiring security analyst showcasing projects, certifications, and technical experience." />
-        <meta name="keywords"
-                content="Cybersecurity, VAPT, SOC, Security Analyst, Kali Linux, Nmap, Portfolio, Shaik Sami Hassan" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shaik Sami Hassan | Cybersecurity Student &amp; Enthusiast</title>
+  <meta name="description"
+    content="Portfolio of Shaik Sami Hassan, a BCA (Hons.) student at Gayatri Vidya Parishad College focused on Security Analysis, Application Security, and Security Engineering." />
+  <meta name="keywords"
+    content="Shaik Sami Hassan, Cybersecurity Student, Security Analysis, Application Security, VAPT, SOC, SIH 2026, Future Interns, Gayatri Vidya Parishad" />
+  <link rel="canonical" href="https://samihzs.in/" />
 
-        <!-- Canonical URL -->
-        <link rel="canonical" href="https://samihzs.in" />
+  <!-- Security: Content Security Policy -->
+  <meta http-equiv="Content-Security-Policy"
+    content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://tryhackme-badges.s3.amazonaws.com; connect-src 'self';" />
 
-        <!-- Open Graph Tags -->
-        <meta property="og:title" content="Shaik Sami Hassan | Cyber Security Intern | Portfolio" />
-        <meta property="og:description"
-                content="Cybersecurity portfolio of Shaik Sami Hassan. Cyber Security Intern, BCA student, VAPT learner, and aspiring security analyst showcasing projects, certifications, and technical experience." />
-        <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://samihzs.in" />
-        <meta property="og:image" content="https://samihzs.in/assets/images/previews/1-personal-portfolio.png" />
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://samihzs.in/" />
+  <meta property="og:title" content="Shaik Sami Hassan | Cybersecurity Enthusiast" />
+  <meta property="og:description"
+    content="Explore the portfolio of Shaik Sami Hassan — a cybersecurity enthusiast interested in application security, vulnerability assessment, penetration testing, and emerging security technologies." />
+  <meta property="og:image" content="https://samihzs.in/assets/images/og-preview.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Shaik Sami Hassan — Cybersecurity Enthusiast portfolio preview (samihzs.in)" />
+  <meta property="og:site_name" content="Shaik Sami Hassan | Portfolio" />
+  <meta property="og:locale" content="en_US" />
 
-        <!-- Twitter Card Tags -->
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Shaik Sami Hassan | Cyber Security Intern | Portfolio" />
-        <meta name="twitter:description"
-                content="Cybersecurity portfolio of Shaik Sami Hassan. Cyber Security Intern, BCA student, VAPT learner, and aspiring security analyst showcasing projects, certifications, and technical experience." />
-        <meta name="twitter:image" content="https://samihzs.in/assets/images/previews/1-personal-portfolio.png" />
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:url" content="https://samihzs.in/" />
+  <meta name="twitter:title" content="Shaik Sami Hassan | Cybersecurity Enthusiast" />
+  <meta name="twitter:description"
+    content="Explore the portfolio of Shaik Sami Hassan — a cybersecurity enthusiast interested in application security, vulnerability assessment, penetration testing, and emerging security technologies." />
+  <meta name="twitter:image" content="https://samihzs.in/assets/images/og-preview.png" />
+  <meta name="twitter:image:alt" content="Shaik Sami Hassan — Cybersecurity Enthusiast portfolio preview (samihzs.in)" />
 
-        <!-- Favicon -->
-        <link rel="icon" type="image/png" sizes="32x32" href="assets/images/icons/favicon.png" />
-        <link rel="icon" type="image/png" sizes="16x16" href="assets/images/icons/favicon.png" />
-        <link rel="apple-touch-icon" sizes="180x180" href="assets/images/icons/favicon.png" />
-        <meta name="theme-color" content="#10131a" />
+  <!-- Favicon & Icons -->
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/images/icons/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/images/icons/favicon-16x16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/images/icons/apple-touch-icon.png" />
+  <meta name="theme-color" content="#080b11" />
 
-        <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries">
-        </script>
-        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&amp;display=swap"
-                rel="stylesheet" />
-        <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
-                rel="stylesheet" />
-        <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
-                rel="stylesheet" />
-        <script id="tailwind-config">
-                tailwind.config = {
-                        darkMode: "class",
-                        theme: {
-                                extend: {
-                                        "colors": {
-                                                "primary-container": "#4d8eff",
-                                                "on-tertiary": "#502400",
-                                                "tertiary": "#ffb786",
-                                                "error-container": "#93000a",
-                                                "on-surface-variant": "#c2c6d6",
-                                                "secondary": "#4edea3",
-                                                "tertiary-fixed-dim": "#ffb786",
-                                                "on-primary": "#002e6a",
-                                                "error": "#ffb4ab",
-                                                "surface-bright": "#363941",
-                                                "primary-fixed-dim": "#adc6ff",
-                                                "on-secondary-fixed-variant": "#005236",
-                                                "inverse-primary": "#005ac2",
-                                                "surface-container-highest": "#32353c",
-                                                "on-secondary-fixed": "#002113",
-                                                "secondary-container": "#00a572",
-                                                "on-tertiary-fixed-variant": "#723600",
-                                                "on-tertiary-fixed": "#311400",
-                                                "secondary-fixed-dim": "#4edea3",
-                                                "on-secondary": "#003824",
-                                                "surface-container": "#1d2027",
-                                                "on-primary-fixed-variant": "#004395",
-                                                "inverse-on-surface": "#2e3038",
-                                                "on-secondary-container": "#00311f",
-                                                "surface": "#10131a",
-                                                "on-primary-fixed": "#001a42",
-                                                "on-tertiary-container": "#461f00",
-                                                "background": "#10131a",
-                                                "on-error-container": "#ffdad6",
-                                                "tertiary-fixed": "#ffdcc6",
-                                                "surface-dim": "#10131a",
-                                                "surface-variant": "#32353c",
-                                                "surface-tint": "#adc6ff",
-                                                "outline-variant": "#424754",
-                                                "on-primary-container": "#00285d",
-                                                "primary": "#adc6ff",
-                                                "inverse-surface": "#e1e2ec",
-                                                "surface-container-lowest": "#0b0e15",
-                                                "surface-container-high": "#272a31",
-                                                "primary-fixed": "#d8e2ff",
-                                                "secondary-fixed": "#6ffbbe",
-                                                "on-surface": "#e1e2ec",
-                                                "on-background": "#e1e2ec",
-                                                "surface-container-low": "#191b23",
-                                                "tertiary-container": "#df7412",
-                                                "on-error": "#690005",
-                                                "outline": "#8c909f"
-                                        },
-                                        "borderRadius": {
-                                                "DEFAULT": "0.125rem",
-                                                "lg": "0.25rem",
-                                                "xl": "0.5rem",
-                                                "full": "0.75rem"
-                                        },
-                                        "spacing": {
-                                                "md": "1.5rem",
-                                                "sm": "1rem",
-                                                "lg": "2.5rem",
-                                                "xs": "0.5rem",
-                                                "unit": "4px",
-                                                "xl": "4rem",
-                                                "gutter": "1.5rem",
-                                                "max-width": "1200px"
-                                        },
-                                        "fontFamily": {
-                                                "body-lg": ["Inter"],
-                                                "body-md": ["Inter"],
-                                                "h2": ["Inter"],
-                                                "h3": ["Inter"],
-                                                "label-sm": ["Inter"],
-                                                "code": ["monospace"],
-                                                "h1": ["Inter"]
-                                        },
-                                        "fontSize": {
-                                                "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
-                                                "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
-                                                "h2": ["30px", { "lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "600" }],
-                                                "h3": ["24px", { "lineHeight": "1.3", "letterSpacing": "-0.01em", "fontWeight": "600" }],
-                                                "label-sm": ["14px", { "lineHeight": "1", "letterSpacing": "0.02em", "fontWeight": "500" }],
-                                                "code": ["14px", { "lineHeight": "1.5", "fontWeight": "400" }],
-                                                "h1": ["48px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700" }]
-                                        }
-                                }
-                        }
-                }
-        </script>
-        <style>
-                body {
-                        scroll-behavior: smooth;
-                }
+  <!-- Google Fonts: Inter (Oracle Sans substitute) & JetBrains Mono (Georgia is native) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;350;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet" />
 
-                .grid-bg {
-                        background-image: linear-gradient(to right, rgba(140, 144, 159, 0.1) 1px, transparent 1px),
-                                linear-gradient(to bottom, rgba(140, 144, 159, 0.1) 1px, transparent 1px);
-                        background-size: 40px 40px;
-                }
-        </style>
-        <link href="assets/css/style.css" rel="stylesheet" />
+  <!-- Vanilla Modular Stylesheets -->
+  <link rel="stylesheet" href="assets/css/style.css?v=20261208g" />
+  <link rel="stylesheet" href="assets/css/components.css?v=20261208g" />
+  <link rel="stylesheet" href="assets/css/responsive.css?v=20261208g" />
+
+  <!-- Schema.org Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Shaik Sami Hassan",
+    "url": "https://samihzs.in",
+    "jobTitle": "Cybersecurity Student & Enthusiast",
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "Gayatri Vidya Parishad College for Degree and PG Courses (Autonomous)",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Visakhapatnam",
+        "addressRegion": "Andhra Pradesh",
+        "addressCountry": "India"
+      }
+    },
+    "sameAs": [
+      "https://github.com/SAMIHZS",
+      "https://www.linkedin.com/in/sami-hzs/",
+      "https://tryhackme.com/p/samihzs249"
+    ],
+    "knowsAbout": [
+      "Cybersecurity",
+      "Vulnerability Assessment",
+      "Application Security",
+      "Security Operations Center (SOC)",
+      "API Security",
+      "Linux Hardening"
+    ]
+  }
+  </script>
 </head>
 
-<body class="bg-background text-on-background font-body-md text-body-md antialiased min-h-screen flex flex-col">
-        <nav class="bg-slate-950/80 backdrop-blur-md font-inter tracking-tight docked full-width top-0 sticky z-50 border-b border-slate-800 flat no shadows text-slate-400"
-                id="navbar">
-                <div class="flex justify-between items-center max-w-7xl mx-auto px-6 h-16 w-full max-w-[1200px]">
-                        <a class="text-xl font-black tracking-tighter text-slate-50 flex items-center gap-2" href="#">
-                                <img src="assets/images/icons/favicon.png" alt="SSH Logo"
-                                        class="h-8 w-8 object-contain rounded-full border border-primary/20" />
-                                <span>SSH</span>
-                        </a>
-                        <div class="nav-menu hidden md:flex gap-md items-center flex-col md:flex-row absolute md:relative top-16 md:top-0 left-0 w-full md:w-auto bg-slate-950/95 md:bg-transparent p-6 md:p-0 border-b border-slate-800 md:border-none shadow-lg md:shadow-none"
-                                id="navMenu">
-                                <a class="text-slate-400 hover:text-slate-100 transition-colors hover:text-blue-400 transition-all duration-200 scale-95 active:scale-90 transition-transform nav-link"
-                                        href="#projects">
-                                        Projects
-                                </a>
-                                <a class="text-slate-400 hover:text-slate-100 transition-colors hover:text-blue-400 transition-all duration-200 scale-95 active:scale-90 transition-transform nav-link"
-                                        href="#certifications">
-                                        Certifications
-                                </a>
-                                <a class="text-slate-400 hover:text-slate-100 transition-colors hover:text-blue-400 transition-all duration-200 scale-95 active:scale-90 transition-transform nav-link"
-                                        href="#experience">
-                                        Experience
-                                </a>
-                                <a class="text-slate-400 hover:text-slate-100 transition-colors hover:text-blue-400 transition-all duration-200 scale-95 active:scale-90 transition-transform nav-link"
-                                        href="#labs">
-                                        Labs
-                                </a>
-                                <a class="text-slate-400 hover:text-slate-100 transition-colors hover:text-blue-400 transition-all duration-200 scale-95 active:scale-90 transition-transform nav-link"
-                                        href="#contact">
-                                        Contact
-                                </a>
-                        </div>
-                        <a class="bg-primary text-on-primary font-label-sm text-label-sm px-md py-sm rounded border border-transparent hover:bg-inverse-primary hover:text-on-primary transition-colors ease-in-out duration-200 hidden md:block"
-                                href="assets/resume/resume.pdf" target="_blank">
-                                Resume
-                        </a>
-                        <button aria-expanded="false"
-                                class="md:hidden text-slate-400 hover:text-slate-100 focus:outline-none transition-colors"
-                                id="navToggle">
-                                <span class="material-symbols-outlined text-3xl">
-                                        menu
-                                </span>
-                        </button>
-                </div>
-        </nav>
-        <main class="flex-grow w-full max-w-[1200px] mx-auto px-gutter grid-bg">
-                <section class="min-h-[819px] flex flex-col justify-center py-xl reveal" id="home">
-                        <div class="max-w-3xl">
-                                <p class="font-code text-code text-primary mb-sm">
-                                        &gt;$ whoami
-                                </p>
-                                <h1 class="font-h1 text-h1 text-on-background mb-sm">
-                                        SHAIK SAMI HASSAN
-                                </h1>
-                                <h2 class="font-h3 text-h3 text-outline mb-md">
-                                        Cybersecurity Student | Security Researcher | Future Security Engineer
-                                </h2>
-                                <p class="font-body-lg text-body-lg text-on-surface-variant mb-lg">
-                                        Dedicated BCA (Honours) student meticulously building hands-on experience in
-                                        defensive security, vulnerability assessment, and security operations. Focused
-                                        on translating theoretical knowledge into practical, robust security
-                                        architectures.
-                                </p>
-                                <div class="flex flex-wrap gap-sm">
-                                        <a class="bg-primary text-on-primary font-label-sm text-label-sm px-md py-sm rounded flex items-center gap-xs hover:bg-inverse-primary hover:text-on-primary transition-colors ease-in-out duration-200"
-                                                href="assets/resume/resume.pdf" target="_blank">
-                                                View Resume
-                                        </a>
-                                        <a class="bg-transparent text-primary border border-outline font-label-sm text-label-sm px-md py-sm rounded flex items-center gap-xs hover:border-primary hover:bg-primary/5 transition-all ease-in-out duration-200"
-                                                download="" href="assets/resume/resume.pdf">
-                                                Download Resume
-                                        </a>
-                                        <a class="bg-transparent text-primary border border-outline font-label-sm text-label-sm px-md py-sm rounded flex items-center gap-xs hover:border-primary hover:bg-primary/5 transition-all ease-in-out duration-200"
-                                                href="#contact">
-                                                <span class="material-symbols-outlined"
-                                                        style="font-variation-settings: 'FILL' 0;">
-                                                        mail
-                                                </span>
-                                                Contact
-                                        </a>
-                                </div>
-                        </div>
-                </section>
-                <section class="py-xl reveal" id="about">
-                        <div class="grid grid-cols-1 md:grid-cols-12 gap-md">
-                                <!-- About Block -->
-                                <div
-                                        class="md:col-span-7 bg-surface-container p-lg rounded-xl border border-surface-variant">
-                                        <h3
-                                                class="font-h3 text-h3 text-on-background flex items-center gap-xs mb-md border-b border-surface-variant pb-sm">
-                                                <span class="material-symbols-outlined text-primary"
-                                                        style="font-variation-settings: 'FILL' 1;">
-                                                        terminal
-                                                </span>
-                                                System Overview
-                                        </h3>
-                                        <p class="font-body-md text-body-md text-on-surface-variant mb-sm">
-                                                I am a Bachelor of Computer Applications (Honours) student with a
-                                                rigorous focus on Cybersecurity. My current academic and practical
-                                                trajectory is centered around Vulnerability Assessment and Penetration
-                                                Testing (VAPT), Security Operations Center (SOC) methodologies, and
-                                                establishing strong defensive postures.
-                                        </p>
-                                        <p class="font-body-md text-body-md text-on-surface-variant">
-                                                I thrive in environments that demand meticulous analysis and continuous
-                                                learning, aiming to contribute meaningfully to organizational security
-                                                resilience.
-                                        </p>
-                                </div>
-                                <!-- Skills Block -->
-                                <div
-                                        class="md:col-span-5 bg-surface-container p-lg rounded-xl border border-surface-variant">
-                                        <h3
-                                                class="font-h3 text-h3 text-on-background flex items-center gap-xs mb-md border-b border-surface-variant pb-sm">
-                                                <span class="material-symbols-outlined text-primary"
-                                                        style="font-variation-settings: 'FILL' 1;">
-                                                        build
-                                                </span>
-                                                Toolkit
-                                        </h3>
-                                        <div class="space-y-md">
-                                                <div>
-                                                        <p class="font-label-sm text-label-sm text-outline mb-xs">
-                                                                Cybersecurity
-                                                        </p>
-                                                        <div class="flex flex-wrap gap-unit">
-                                                                <span
-                                                                        class="bg-surface-variant text-on-surface font-label-sm text-label-sm px-xs py-unit rounded">
-                                                                        Threat Awareness
-                                                                </span>
-                                                                <span
-                                                                        class="bg-surface-variant text-on-surface font-label-sm text-label-sm px-xs py-unit rounded">
-                                                                        VAPT Basics
-                                                                </span>
-                                                                <span
-                                                                        class="bg-surface-variant text-on-surface font-label-sm text-label-sm px-xs py-unit rounded">
-                                                                        SOC Fundamentals
-                                                                </span>
-                                                        </div>
-                                                </div>
-                                                <div>
-                                                        <p class="font-label-sm text-label-sm text-outline mb-xs">
-                                                                Tools &amp; Systems
-                                                        </p>
-                                                        <div class="flex flex-wrap gap-unit">
-                                                                <span
-                                                                        class="bg-surface-variant text-on-surface font-label-sm text-label-sm px-xs py-unit rounded">
-                                                                        Kali Linux
-                                                                </span>
-                                                                <span
-                                                                        class="bg-surface-variant text-on-surface font-label-sm text-label-sm px-xs py-unit rounded">
-                                                                        Nmap
-                                                                </span>
-                                                                <span
-                                                                        class="bg-surface-variant text-on-surface font-label-sm text-label-sm px-xs py-unit rounded">
-                                                                        Wireshark
-                                                                </span>
-                                                                <span
-                                                                        class="bg-surface-variant text-on-surface font-label-sm text-label-sm px-xs py-unit rounded">
-                                                                        TCP/IP
-                                                                </span>
-                                                        </div>
-                                                </div>
-                                                <div>
-                                                        <p class="font-label-sm text-label-sm text-outline mb-xs">
-                                                                Programming
-                                                        </p>
-                                                        <div class="flex flex-wrap gap-unit">
-                                                                <span
-                                                                        class="bg-surface-variant text-on-surface font-label-sm text-label-sm px-xs py-unit rounded">
-                                                                        Python
-                                                                </span>
-                                                                <span
-                                                                        class="bg-surface-variant text-on-surface font-label-sm text-label-sm px-xs py-unit rounded">
-                                                                        C
-                                                                </span>
-                                                                <span
-                                                                        class="bg-surface-variant text-on-surface font-label-sm text-label-sm px-xs py-unit rounded">
-                                                                        Bash
-                                                                </span>
-                                                        </div>
-                                                </div>
-                                        </div>
-                                </div>
-                        </div>
-                </section>
-                <section class="py-xl reveal" id="projects">
-                        <header class="mb-xl text-center md:text-left">
-                                <h2 class="font-h2 text-h2 text-on-background mb-4">
-                                        Strategic Deployments
-                                </h2>
-                                <p class="font-body-lg text-body-lg text-on-surface-variant max-w-3xl">
-                                        A curated selection of technical projects focusing on vulnerability assessment,
-                                        custom automation, and infrastructure security. Each deployment demonstrates
-                                        applied methodologies in risk mitigation and secure software development
-                                        lifecycle practices.
-                                </p>
-                        </header>
-                        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
-                                <!-- Project 1: Featured (Takes 2 columns on lg screens) -->
-                                <article
-                                        class="col-span-1 md:col-span-2 lg:col-span-2 bg-[#1e293b] border border-[#334155] border-t-2 border-t-primary-container rounded flex flex-col justify-between p-lg transition-all duration-200 hover:border-primary-container/50">
-                                        <div>
-                                                <div class="flex items-start justify-between mb-sm">
-                                                        <h2 class="font-h2 text-h2 text-on-background">
-                                                                Website Security Assessment - samihzs.in
-                                                        </h2>
-                                                        <span class="material-symbols-outlined text-primary-fixed-dim"
-                                                                style="font-variation-settings: 'FILL' 1;">
-                                                                security
-                                                        </span>
-                                                </div>
-                                                <p class="font-body-md text-body-md text-on-surface-variant mb-lg">
-                                                        Comprehensive Vulnerability Assessment and Penetration Testing
-                                                        (VAPT) executed on personal infrastructure. Identified critical
-                                                        misconfigurations, applied security patches, and hardened the
-                                                        web server against common OWASP Top 10 vectors.
-                                                </p>
-                                                <div class="flex flex-wrap gap-xs mb-lg">
-                                                        <span
-                                                                class="bg-[#1e293b] border border-[#334155] text-on-surface-variant px-2 py-1 rounded font-label-sm text-label-sm">
-                                                                Burp Suite
-                                                        </span>
-                                                        <span
-                                                                class="bg-[#1e293b] border border-[#334155] text-on-surface-variant px-2 py-1 rounded font-label-sm text-label-sm">
-                                                                Nmap
-                                                        </span>
-                                                        <span
-                                                                class="bg-[#1e293b] border border-[#334155] text-on-surface-variant px-2 py-1 rounded font-label-sm text-label-sm">
-                                                                Linux Servers
-                                                        </span>
-                                                        <span
-                                                                class="bg-[#1e293b] border border-[#334155] text-on-surface-variant px-2 py-1 rounded font-label-sm text-label-sm">
-                                                                Web App Sec
-                                                        </span>
-                                                </div>
-                                        </div>
-                                        <div>
-                                                <a class="inline-flex items-center gap-xs border border-[#334155] text-on-background bg-transparent px-4 py-2 rounded font-label-sm text-label-sm hover:border-primary-container hover:bg-primary-container/5 transition-all duration-200 w-fit"
-                                                        href="https://github.com/SAMIHZS/FUTURE_CS_01" target="_blank">
-                                                        <span class="material-symbols-outlined text-[18px]">
-                                                                code
-                                                        </span>
-                                                        View on GitHub
-                                                </a>
-                                        </div>
-                                </article>
-                                <!-- Project 2 -->
-                                <article
-                                        class="col-span-1 bg-[#1e293b] border border-[#334155] rounded flex flex-col justify-between p-lg transition-all duration-200 hover:border-primary-container/50">
-                                        <div>
-                                                <div class="flex items-start justify-between mb-sm">
-                                                        <h3 class="font-h3 text-h3 text-on-background">
-                                                                Cybersecurity Learning Repository
-                                                        </h3>
-                                                </div>
-                                                <p class="font-body-md text-body-md text-on-surface-variant mb-lg">
-                                                        SecLearning: A structured, publicly available repository
-                                                        documenting ongoing research, lab walk-throughs, and
-                                                        methodologies for malware analysis and incident response.
-                                                </p>
-                                                <div class="flex flex-wrap gap-xs mb-lg">
-                                                        <span
-                                                                class="bg-[#1e293b] border border-[#334155] text-on-surface-variant px-2 py-1 rounded font-label-sm text-label-sm">
-                                                                Markdown
-                                                        </span>
-                                                        <span
-                                                                class="bg-[#1e293b] border border-[#334155] text-on-surface-variant px-2 py-1 rounded font-label-sm text-label-sm">
-                                                                Git
-                                                        </span>
-                                                        <span
-                                                                class="bg-[#1e293b] border border-[#334155] text-on-surface-variant px-2 py-1 rounded font-label-sm text-label-sm">
-                                                                Documentation
-                                                        </span>
-                                                </div>
-                                        </div>
-                                        <div>
-                                                <a class="inline-flex items-center gap-xs border border-[#334155] text-on-background bg-transparent px-4 py-2 rounded font-label-sm text-label-sm hover:border-primary-container hover:bg-primary-container/5 transition-all duration-200 w-fit"
-                                                        href="https://github.com/SAMIHZS/CYBERSECURITY-PROJECTS"
-                                                        target="_blank">
-                                                        <span class="material-symbols-outlined text-[18px]">
-                                                                folder_open
-                                                        </span>
-                                                        Explore Repository
-                                                </a>
-                                        </div>
-                                </article>
-                                <!-- Project 3 -->
-                                <article
-                                        class="col-span-1 bg-[#1e293b] border border-[#334155] rounded flex flex-col justify-between p-lg transition-all duration-200 hover:border-primary-container/50">
-                                        <div>
-                                                <div class="flex items-start justify-between mb-sm">
-                                                        <h3 class="font-h3 text-h3 text-on-background">
-                                                                Attendance Management System
-                                                        </h3>
-                                                </div>
-                                                <p class="font-body-md text-body-md text-on-surface-variant mb-lg">
-                                                        A secure backend system developed for tracking attendance
-                                                        metrics, focusing on input sanitization, secure session
-                                                        handling, and database optimization.
-                                                </p>
-                                                <div class="flex flex-wrap gap-xs mb-lg">
-                                                        <span
-                                                                class="bg-[#1e293b] border border-[#334155] text-on-surface-variant px-2 py-1 rounded font-label-sm text-label-sm">
-                                                                Python
-                                                        </span>
-                                                        <span
-                                                                class="bg-[#1e293b] border border-[#334155] text-on-surface-variant px-2 py-1 rounded font-label-sm text-label-sm">
-                                                                SQL
-                                                        </span>
-                                                        <span
-                                                                class="bg-[#1e293b] border border-[#334155] text-on-surface-variant px-2 py-1 rounded font-label-sm text-label-sm">
-                                                                Cryptography
-                                                        </span>
-                                                </div>
-                                        </div>
-                                        <div>
-                                                <a class="inline-flex items-center gap-xs border border-[#334155] text-on-background bg-transparent px-4 py-2 rounded font-label-sm text-label-sm hover:border-primary-container hover:bg-primary-container/5 transition-all duration-200 w-fit"
-                                                        href="https://github.com/SAMIHZS/ATTENDANCE-SYSTEM"
-                                                        target="_blank">
-                                                        <span class="material-symbols-outlined text-[18px]">
-                                                                code
-                                                        </span>
-                                                        View on GitHub
-                                                </a>
-                                        </div>
-                                </article>
-                                <!-- Project 4: Code block emphasis -->
-                                <article
-                                        class="col-span-1 md:col-span-2 lg:col-span-2 bg-[#1e293b] border border-[#334155] rounded flex flex-col lg:flex-row gap-lg p-lg transition-all duration-200 hover:border-primary-container/50">
-                                        <div class="flex-1 flex flex-col justify-between">
-                                                <div>
-                                                        <div class="flex items-start justify-between mb-sm">
-                                                                <h3 class="font-h3 text-h3 text-on-background">
-                                                                        File Organizer Automation Tool
-                                                                </h3>
-                                                                <span
-                                                                        class="material-symbols-outlined text-outline-variant">
-                                                                        terminal
-                                                                </span>
-                                                        </div>
-                                                        <p
-                                                                class="font-body-md text-body-md text-on-surface-variant mb-lg">
-                                                                A lightweight, robust shell script utility designed to
-                                                                automatically parse, sort, and securely archive chaotic
-                                                                file structures on Linux-based systems. Improves
-                                                                workflow efficiency and enforces secure file permissions
-                                                                upon archival.
-                                                        </p>
-                                                        <div class="flex flex-wrap gap-xs mb-lg">
-                                                                <span
-                                                                        class="bg-[#1e293b] border border-[#334155] text-on-surface-variant px-2 py-1 rounded font-label-sm text-label-sm">
-                                                                        Bash
-                                                                </span>
-                                                                <span
-                                                                        class="bg-[#1e293b] border border-[#334155] text-on-surface-variant px-2 py-1 rounded font-label-sm text-label-sm">
-                                                                        Linux
-                                                                </span>
-                                                                <span
-                                                                        class="bg-[#1e293b] border border-[#334155] text-on-surface-variant px-2 py-1 rounded font-label-sm text-label-sm">
-                                                                        Automation
-                                                                </span>
-                                                        </div>
-                                                </div>
-                                                <div>
-                                                        <a class="inline-flex items-center gap-xs border border-[#334155] text-on-background bg-transparent px-4 py-2 rounded font-label-sm text-label-sm hover:border-primary-container hover:bg-primary-container/5 transition-all duration-200 w-fit"
-                                                                href="https://github.com/SAMIHZS/CYBERSECURITY-PROJECTS/tree/main/FILE%20ORGANIZER"
-                                                                target="_blank">
-                                                                <span class="material-symbols-outlined text-[18px]">
-                                                                        code
-                                                                </span>
-                                                                View on GitHub
-                                                        </a>
-                                                </div>
-                                        </div>
-                                        <div class="flex-1 hidden md:block">
-                                                <div
-                                                        class="bg-black border border-[#334155] rounded h-full p-4 flex flex-col">
-                                                        <div class="flex gap-2 mb-4">
-                                                                <div class="w-3 h-3 rounded-full bg-slate-700">
-                                                                </div>
-                                                                <div class="w-3 h-3 rounded-full bg-slate-700">
-                                                                </div>
-                                                                <div class="w-3 h-3 rounded-full bg-slate-700">
-                                                                </div>
-                                                        </div>
-                                                        <pre class="font-code text-code text-slate-300 overflow-x-auto"><code>#!/bin/bash
-# Secure File Organizer v1.2
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
 
-TARGET_DIR="/var/log/analysis"
-ARCHIVE_DIR="/mnt/secure_archive"
-
-echo "[*] Initiating secure sort..."
-find "$TARGET_DIR" -type f -name "*.pcap" \
-     -exec mv {} "$ARCHIVE_DIR/pcaps/" \; \
-     -exec chmod 600 "$ARCHIVE_DIR/pcaps/"{} \;
-
-echo "[+] Operation completed securely."</code></pre>
-                                                </div>
-                                        </div>
-                                </article>
-                        </div>
-                </section>
-                <section class="py-xl reveal" id="certifications">
-                        <header class="mb-lg">
-                                <h2 class="font-h2 text-h2 text-on-background mb-xs">
-                                        Professional Validations
-                                </h2>
-                                <p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
-                                        A verified record of technical competence and security expertise across cloud
-                                        platforms, networks, and specialized security operations.
-                                </p>
-                        </header>
-                        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-md">
-                                <!-- Card 1: Google Cybersecurity -->
-                                <article class="bg-[#1e293b] border border-[#334155] rounded-xl overflow-hidden hover:border-primary transition-colors duration-200 flex flex-col group cert-card cursor-pointer"
-                                        data-cert-index="0">
-                                        <div class="h-48 w-full bg-surface-container-highest relative overflow-hidden">
-                                                <img alt="Google Cybersecurity Certificate Preview"
-                                                        class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity duration-300 mix-blend-luminosity hover:mix-blend-normal"
-                                                        data-alt="A sleek, modern digital certificate displayed on a dark, high-contrast interface. The certificate features subtle holographic security elements and a prominent tech company logo. The lighting is low-key with cool blue accents reflecting a sophisticated, corporate cybersecurity aesthetic. The overall mood conveys technical authority and precision."
-                                                        loading="lazy" src="assets/images/certifications/cert1.jpg" />
-                                                <div
-                                                        class="absolute inset-0 bg-gradient-to-t from-[#1e293b] to-transparent">
-                                                </div>
-                                        </div>
-                                        <div class="p-6 flex flex-col flex-grow">
-                                                <div class="flex items-center gap-2 mb-3">
-                                                        <span
-                                                                class="material-symbols-outlined text-primary text-[20px]">
-                                                                verified
-                                                        </span>
-                                                        <span class="font-label-sm text-label-sm text-primary">
-                                                                Google
-                                                        </span>
-                                                </div>
-                                                <h2 class="font-h3 text-h3 text-on-surface mb-2">
-                                                        Google Cybersecurity
-                                                </h2>
-                                                <p
-                                                        class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">
-                                                        Comprehensive foundation in security models, network defense,
-                                                        Linux, SQL, and Python for security automation.
-                                                </p>
-                                                <button class="w-full border border-[#334155] text-on-surface font-label-sm text-label-sm py-2 rounded-DEFAULT hover:border-primary hover:bg-primary/5 transition-all duration-200 flex items-center justify-center gap-2 cert-btn"
-                                                        data-cert-index="0">
-                                                        View Certificate
-                                                        <span class="material-symbols-outlined text-[16px]">
-                                                                zoom_in
-                                                        </span>
-                                                </button>
-                                        </div>
-                                </article>
-                                <!-- Card 2: Play It Safe -->
-                                <article class="bg-[#1e293b] border border-[#334155] rounded-xl overflow-hidden hover:border-primary transition-colors duration-200 flex flex-col group cert-card cursor-pointer"
-                                        data-cert-index="1">
-                                        <div class="h-48 w-full bg-surface-container-highest relative overflow-hidden">
-                                                <img alt="Risk Management Certificate Preview"
-                                                        class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity duration-300 mix-blend-luminosity hover:mix-blend-normal"
-                                                        data-alt="A macro shot of a complex data flow diagram displayed on a high-resolution dark monitor. Nodes and edges glow in subtle shades of cyan and primary blue against a deep black background. The image represents risk management and threat modeling in a corporate IT environment. The lighting emphasizes a modern, analytical, and secure atmosphere."
-                                                        loading="lazy" src="assets/images/certifications/cert2.jpg" />
-                                                <div
-                                                        class="absolute inset-0 bg-gradient-to-t from-[#1e293b] to-transparent">
-                                                </div>
-                                        </div>
-                                        <div class="p-6 flex flex-col flex-grow">
-                                                <div class="flex items-center gap-2 mb-3">
-                                                        <span
-                                                                class="material-symbols-outlined text-primary text-[20px]">
-                                                                verified
-                                                        </span>
-                                                        <span class="font-label-sm text-label-sm text-primary">
-                                                                Google
-                                                        </span>
-                                                </div>
-                                                <h2 class="font-h3 text-h3 text-on-surface mb-2">
-                                                        Play It Safe: Manage Security Risks
-                                                </h2>
-                                                <p
-                                                        class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">
-                                                        Methodologies for identifying vulnerabilities, assessing risk
-                                                        levels, and implementing mitigation strategies.
-                                                </p>
-                                                <button class="w-full border border-[#334155] text-on-surface font-label-sm text-label-sm py-2 rounded-DEFAULT hover:border-primary hover:bg-primary/5 transition-all duration-200 flex items-center justify-center gap-2 cert-btn"
-                                                        data-cert-index="1">
-                                                        View Certificate
-                                                        <span class="material-symbols-outlined text-[16px]">
-                                                                zoom_in
-                                                        </span>
-                                                </button>
-                                        </div>
-                                </article>
-                                <!-- Card 3: Connect and Protect -->
-                                <article class="bg-[#1e293b] border border-[#334155] rounded-xl overflow-hidden hover:border-primary transition-colors duration-200 flex flex-col group cert-card cursor-pointer"
-                                        data-cert-index="2">
-                                        <div class="h-48 w-full bg-surface-container-highest relative overflow-hidden">
-                                                <img alt="Network Security Certificate Preview"
-                                                        class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity duration-300 mix-blend-luminosity hover:mix-blend-normal"
-                                                        data-alt="A stylized visualization of network topology glowing with neon blue connections over a dark, matte surface. Server racks faintly visible in the background suggest enterprise infrastructure. The visual tone is high-tech, secure, and professional, aligning with modern cloud security aesthetics."
-                                                        loading="lazy" src="assets/images/certifications/cert3.jpg" />
-                                                <div
-                                                        class="absolute inset-0 bg-gradient-to-t from-[#1e293b] to-transparent">
-                                                </div>
-                                        </div>
-                                        <div class="p-6 flex flex-col flex-grow">
-                                                <div class="flex items-center gap-2 mb-3">
-                                                        <span
-                                                                class="material-symbols-outlined text-primary text-[20px]">
-                                                                verified
-                                                        </span>
-                                                        <span class="font-label-sm text-label-sm text-primary">
-                                                                Google
-                                                        </span>
-                                                </div>
-                                                <h2 class="font-h3 text-h3 text-on-surface mb-2">
-                                                        Connect and Protect: Networks and Network Security
-                                                </h2>
-                                                <p
-                                                        class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">
-                                                        Deep dive into network architecture, protocols, and securing
-                                                        communications against interception and tampering.
-                                                </p>
-                                                <button class="w-full border border-[#334155] text-on-surface font-label-sm text-label-sm py-2 rounded-DEFAULT hover:border-primary hover:bg-primary/5 transition-all duration-200 flex items-center justify-center gap-2 cert-btn"
-                                                        data-cert-index="2">
-                                                        View Certificate
-                                                        <span class="material-symbols-outlined text-[16px]">
-                                                                zoom_in
-                                                        </span>
-                                                </button>
-                                        </div>
-                                </article>
-                                <!-- Card 4: Linux and SQL -->
-                                <article class="bg-[#1e293b] border border-[#334155] rounded-xl overflow-hidden hover:border-primary transition-colors duration-200 flex flex-col group lg:col-span-2 cert-card cursor-pointer"
-                                        data-cert-index="3">
-                                        <div class="flex flex-col md:flex-row h-full">
-                                                <div
-                                                        class="md:w-2/5 h-48 md:h-auto bg-surface-container-highest relative overflow-hidden">
-                                                        <img alt="Linux and SQL Certificate Preview"
-                                                                class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity duration-300 mix-blend-luminosity hover:mix-blend-normal"
-                                                                data-alt="A clean, minimalist abstract composition featuring lines of code blending into database schema representations. The colors are strictly restricted to deep slates, blacks, and electric blue highlights. The imagery conveys a sense of structured data analysis and system administration within a secure, technical environment."
-                                                                loading="lazy"
-                                                                src="assets/images/certifications/cert4.jpg" />
-                                                        <div
-                                                                class="absolute inset-0 bg-gradient-to-t md:bg-gradient-to-r from-[#1e293b] to-transparent">
-                                                        </div>
-                                                </div>
-                                                <div class="p-6 flex flex-col justify-center flex-grow md:w-3/5">
-                                                        <div class="flex items-center gap-2 mb-3">
-                                                                <span
-                                                                        class="material-symbols-outlined text-primary text-[20px]">
-                                                                        verified
-                                                                </span>
-                                                                <span class="font-label-sm text-label-sm text-primary">
-                                                                        Google
-                                                                </span>
-                                                        </div>
-                                                        <h2 class="font-h3 text-h3 text-on-surface mb-2">
-                                                                Linux and SQL
-                                                        </h2>
-                                                        <p
-                                                                class="font-body-md text-body-md text-on-surface-variant mb-6">
-                                                                Practical application of command-line tools for system
-                                                                administration and querying relational databases for
-                                                                security analysis.
-                                                        </p>
-                                                        <div class="mt-auto">
-                                                                <button class="border border-[#334155] text-on-surface font-label-sm text-label-sm py-2 px-6 rounded-DEFAULT hover:border-primary hover:bg-primary/5 transition-all duration-200 inline-flex items-center justify-center gap-2 cert-btn"
-                                                                        data-cert-index="3">
-                                                                        View Certificate
-                                                                        <span
-                                                                                class="material-symbols-outlined text-[16px]">
-                                                                                zoom_in
-                                                                        </span>
-                                                                </button>
-                                                        </div>
-                                                </div>
-                                        </div>
-                                </article>
-                                <!-- Card 5: Intro to Security in AI -->
-                                <article class="bg-[#1e293b] border border-[#334155] rounded-xl overflow-hidden hover:border-primary transition-colors duration-200 flex flex-col group cert-card cursor-pointer"
-                                        data-cert-index="4">
-                                        <div class="p-6 flex flex-col flex-grow relative overflow-hidden">
-                                                <!-- Subtle background texture instead of image for variety -->
-                                                <div class="absolute top-0 right-0 p-4 opacity-10">
-                                                        <span class="material-symbols-outlined text-[120px]">
-                                                                psychology
-                                                        </span>
-                                                </div>
-                                                <div class="relative z-10">
-                                                        <div class="flex items-center gap-2 mb-3">
-                                                                <span
-                                                                        class="material-symbols-outlined text-primary text-[20px]">
-                                                                        verified
-                                                                </span>
-                                                                <span class="font-label-sm text-label-sm text-primary">
-                                                                        Google
-                                                                </span>
-                                                        </div>
-                                                        <h2 class="font-h3 text-h3 text-on-surface mb-2">
-                                                                Introduction to Security in AI
-                                                        </h2>
-                                                        <p
-                                                                class="font-body-md text-body-md text-on-surface-variant mb-6">
-                                                                Emerging concepts in securing machine learning models
-                                                                and understanding adversarial attacks on AI systems.
-                                                        </p>
-                                                </div>
-                                                <div class="mt-auto relative z-10">
-                                                        <button class="w-full border border-[#334155] text-on-surface font-label-sm text-label-sm py-2 rounded-DEFAULT hover:border-primary hover:bg-primary/5 transition-all duration-200 flex items-center justify-center gap-2 cert-btn"
-                                                                data-cert-index="4">
-                                                                View Certificate
-                                                                <span class="material-symbols-outlined text-[16px]">
-                                                                        zoom_in
-                                                                </span>
-                                                        </button>
-                                                </div>
-                                        </div>
-                                </article>
-                                <!-- Card 6: Deloitte Simulation -->
-                        </div>
-                </section>
-                <section class="py-xl reveal" id="experience">
-                        <header class="mb-xl text-center md:text-left border-b border-surface-variant pb-lg">
-                                <h2 class="font-h2 text-h2 text-on-background mb-sm">
-                                        Professional Evolution
-                                </h2>
-                                <p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
-                                        A chronological timeline of my journey through cyber security, academia, and
-                                        leadership.
-                                </p>
-                        </header>
-                        <div class="relative pl-sm md:pl-0">
-                                <!-- Central Line for Desktop -->
-                                <div
-                                        class="hidden md:block absolute left-1/2 transform -translate-x-1/2 top-0 bottom-0 w-px bg-surface-variant">
-                                </div>
-                                <!-- Left Line for Mobile -->
-                                <div class="md:hidden absolute left-[15px] top-0 bottom-0 w-px bg-surface-variant">
-                                </div>
-                                <!-- Timeline Item 1: Education -->
-                                <div class="relative flex flex-col md:flex-row items-center md:justify-between mb-xl">
-                                        <!-- Timeline Dot -->
-                                        <div
-                                                class="absolute left-[-5px] md:left-1/2 md:-ml-2 w-4 h-4 rounded-full bg-surface-dim border-2 border-secondary z-10">
-                                        </div>
-                                        <!-- Content (Left Side Desktop, Right Side Mobile) -->
-                                        <div class="w-full md:w-5/12 pl-lg md:pl-0 md:pr-lg md:text-right">
-                                                <div
-                                                        class="bg-surface-container-low border border-surface-variant p-md rounded-lg hover:border-secondary transition-colors duration-200">
-                                                        <div class="flex items-center md:justify-end gap-xs mb-xs">
-                                                                <span
-                                                                        class="material-symbols-outlined text-secondary text-xl">
-                                                                        school
-                                                                </span>
-                                                                <h3 class="font-h3 text-h3 text-on-surface">
-                                                                        BCA (Honours) Student
-                                                                </h3>
-                                                        </div>
-                                                        <p class="font-label-sm text-label-sm text-secondary mb-sm">
-                                                                Academic Institution • 2024 - Present
-                                                        </p>
-
-                                                        <p
-                                                                class="font-body-md text-body-md text-on-surface-variant mb-md">
-                                                                Pursuing advanced studies in computer applications with
-                                                                a strong foundation in programming, systems
-                                                                architecture, and foundational security concepts.
-                                                        </p>
-                                                        <div class="flex flex-wrap gap-xs md:justify-end">
-                                                                <span
-                                                                        class="bg-surface-container-highest px-2 py-1 rounded text-label-sm font-label-sm text-on-surface">
-                                                                        Computer Science
-                                                                </span>
-                                                                <span
-                                                                        class="bg-surface-container-highest px-2 py-1 rounded text-label-sm font-label-sm text-on-surface">
-                                                                        Architecture
-                                                                </span>
-                                                        </div>
-                                                </div>
-                                        </div>
-                                        <!-- Spacer for right side on Desktop -->
-                                        <div class="hidden md:block w-5/12">
-                                        </div>
-                                </div>
-                                <!-- Timeline Item 2: Deloitte -->
-                                <div class="relative flex flex-col md:flex-row items-center md:justify-between mb-xl">
-                                        <!-- Timeline Dot -->
-                                        <div
-                                                class="absolute left-[-5px] md:left-1/2 md:-ml-2 w-4 h-4 rounded-full bg-surface-dim border-2 border-primary z-10">
-                                        </div>
-                                        <!-- Spacer for left side on Desktop -->
-                                        <div class="hidden md:block w-5/12">
-                                        </div>
-                                        <!-- Content (Right Side Desktop & Mobile) -->
-                                        <div class="w-full md:w-5/12 pl-lg md:pl-lg">
-                                                <div
-                                                        class="bg-surface-container-low border border-surface-variant p-md rounded-lg hover:border-primary transition-colors duration-200">
-                                                        <div class="flex items-center gap-xs mb-xs">
-                                                                <span
-                                                                        class="material-symbols-outlined text-primary text-xl">
-                                                                        work
-                                                                </span>
-                                                                <h3 class="font-h3 text-h3 text-on-surface">
-                                                                        Deloitte Cyber Job Simulation
-                                                                </h3>
-                                                        </div>
-                                                        <p class="font-label-sm text-label-sm text-primary mb-sm">
-                                                                Forage • 2024
-                                                        </p>
-                                                        <p
-                                                                class="font-body-md text-body-md text-on-surface-variant mb-md">
-                                                                Completed practical tasks in cybersecurity operations,
-                                                                threat analysis, and risk mitigation simulating a
-                                                                real-world corporate environment.
-                                                        </p>
-                                                        <div class="flex flex-wrap gap-xs">
-                                                                <span
-                                                                        class="bg-surface-container-highest px-2 py-1 rounded text-label-sm font-label-sm text-on-surface">
-                                                                        Threat Analysis
-                                                                </span>
-                                                                <span
-                                                                        class="bg-surface-container-highest px-2 py-1 rounded text-label-sm font-label-sm text-on-surface">
-                                                                        Risk Mitigation
-                                                                </span>
-                                                        </div>
-                                                </div>
-                                        </div>
-                                </div>
-                                <!-- Timeline Item 3: Leadership -->
-                                <div class="relative flex flex-col md:flex-row items-center md:justify-between mb-xl">
-                                        <!-- Timeline Dot -->
-                                        <div
-                                                class="absolute left-[-5px] md:left-1/2 md:-ml-2 w-4 h-4 rounded-full bg-surface-dim border-2 border-tertiary-container z-10">
-                                        </div>
-                                        <!-- Content (Left Side Desktop, Right Side Mobile) -->
-                                        <div class="w-full md:w-5/12 pl-lg md:pl-0 md:pr-lg md:text-right">
-                                                <div
-                                                        class="bg-surface-container-low border border-surface-variant p-md rounded-lg hover:border-tertiary-container transition-colors duration-200">
-                                                        <div class="flex items-center md:justify-end gap-xs mb-xs">
-                                                                <span
-                                                                        class="material-symbols-outlined text-tertiary-container text-xl">
-                                                                        groups
-                                                                </span>
-                                                                <h3 class="font-h3 text-h3 text-on-surface">
-                                                                        SIH 2025 Team Leader
-                                                                </h3>
-                                                        </div>
-                                                        <p
-                                                                class="font-label-sm text-label-sm text-tertiary-container mb-sm">
-                                                                Hackathon Participant • 2024 - 2025
-                                                        </p>
-                                                        <p
-                                                                class="font-body-md text-body-md text-on-surface-variant mb-md">
-                                                                Led a cross-functional team in the Smart India
-                                                                Hackathon, driving project ideation, technical
-                                                                architecture design, and final implementation delivery
-                                                                under strict deadlines.
-                                                        </p>
-                                                        <div class="flex flex-wrap gap-xs md:justify-end">
-                                                                <span
-                                                                        class="bg-surface-container-highest px-2 py-1 rounded text-label-sm font-label-sm text-on-surface">
-                                                                        Leadership
-                                                                </span>
-                                                                <span
-                                                                        class="bg-surface-container-highest px-2 py-1 rounded text-label-sm font-label-sm text-on-surface">
-                                                                        Project Management
-                                                                </span>
-                                                        </div>
-                                                </div>
-                                        </div>
-                                        <!-- Spacer for right side on Desktop -->
-                                        <div class="hidden md:block w-5/12">
-                                        </div>
-                                </div>
-                                <!-- Timeline Item 4: Hackathon -->
-                                <div class="relative flex flex-col md:flex-row items-center md:justify-between mb-xl">
-                                        <!-- Timeline Dot -->
-                                        <div
-                                                class="absolute left-[-5px] md:left-1/2 md:-ml-2 w-4 h-4 rounded-full bg-surface-dim border-2 border-secondary z-10">
-                                        </div>
-                                        <!-- Spacer for left side on Desktop -->
-                                        <div class="hidden md:block w-5/12">
-                                        </div>
-                                        <!-- Content (Right Side Desktop & Mobile) -->
-                                        <div class="w-full md:w-5/12 pl-lg md:pl-lg">
-                                                <div
-                                                        class="bg-surface-container-low border border-surface-variant p-md rounded-lg hover:border-secondary transition-colors duration-200">
-                                                        <div class="flex items-center gap-xs mb-xs">
-                                                                <span
-                                                                        class="material-symbols-outlined text-secondary text-xl">
-                                                                        event
-                                                                </span>
-                                                                <h3 class="font-h3 text-h3 text-on-surface">
-                                                                        24 Hour Hackathon
-                                                                </h3>
-                                                        </div>
-                                                        <p class="font-label-sm text-label-sm text-secondary mb-sm">
-                                                                Participant • 2024
-                                                        </p>
-                                                        <p
-                                                                class="font-body-md text-body-md text-on-surface-variant mb-md">
-                                                                Collaborated in a high-pressure 24-hour hackathon,
-                                                                rapidly prototyping and deploying innovative solutions.
-                                                        </p>
-                                                        <div class="flex flex-wrap gap-xs">
-                                                                <span
-                                                                        class="bg-surface-container-highest px-2 py-1 rounded text-label-sm font-label-sm text-on-surface">
-                                                                        Rapid Prototyping
-                                                                </span>
-                                                                <span
-                                                                        class="bg-surface-container-highest px-2 py-1 rounded text-label-sm font-label-sm text-on-surface">
-                                                                        Teamwork
-                                                                </span>
-                                                        </div>
-                                                </div>
-                                        </div>
-                                </div>
-                                <!-- Timeline Item 5: Intern -->
-                                <div class="relative flex flex-col md:flex-row items-center md:justify-between mb-xl">
-                                        <!-- Timeline Dot -->
-                                        <div
-                                                class="absolute left-[-5px] md:left-1/2 md:-ml-2 w-4 h-4 rounded-full bg-surface-dim border-2 border-primary z-10">
-                                        </div>
-                                        <!-- Content (Left Side Desktop, Right Side Mobile) -->
-                                        <div class="w-full md:w-5/12 pl-lg md:pl-0 md:pr-lg md:text-right">
-                                                <div
-                                                        class="bg-surface-container-low border border-surface-variant p-md rounded-lg hover:border-primary transition-colors duration-200">
-                                                        <div class="flex items-center md:justify-end gap-xs mb-xs">
-                                                                <span
-                                                                        class="material-symbols-outlined text-primary text-xl">
-                                                                        security
-                                                                </span>
-                                                                <h3 class="font-h3 text-h3 text-on-surface">
-                                                                        Cyber Security Intern
-                                                                </h3>
-                                                        </div>
-                                                        <p class="font-label-sm text-label-sm text-primary mb-sm">
-                                                                Future Interns • April 2026 - Present
-                                                        </p>
-                                                        <p
-                                                                class="font-body-md text-body-md text-on-surface-variant mb-md">
-                                                                Specializing in reconnaissance, technical analysis, and
-                                                                developing comprehensive security documentation within
-                                                                enterprise Linux environments.
-                                                        </p>
-                                                        <div class="flex flex-wrap gap-xs md:justify-end">
-                                                                <span
-                                                                        class="bg-surface-container-highest px-2 py-1 rounded text-label-sm font-label-sm text-on-surface">
-                                                                        Linux
-                                                                </span>
-                                                                <span
-                                                                        class="bg-surface-container-highest px-2 py-1 rounded text-label-sm font-label-sm text-on-surface">
-                                                                        Reconnaissance
-                                                                </span>
-                                                                <span
-                                                                        class="bg-surface-container-highest px-2 py-1 rounded text-label-sm font-label-sm text-on-surface">
-                                                                        Analysis
-                                                                </span>
-                                                        </div>
-                                                </div>
-                                        </div>
-                                        <!-- Spacer for right side on Desktop -->
-                                        <div class="hidden md:block w-5/12">
-                                        </div>
-                                </div>
-                        </div>
-                        </div>
-                </section>
-                <section class="py-xl reveal" id="labs">
-                        <header class="mb-xl text-center md:text-left">
-                                <h2 class="font-h2 text-h2 text-on-surface mb-xs">
-                                        Tactical Labs &amp; Research
-                                </h2>
-                                <p class="font-body-lg text-body-lg text-on-surface-variant max-w-3xl">
-                                        Continuous practical engagement and methodology development across offensive and
-                                        defensive paradigms.
-                                </p>
-                        </header>
-                        <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
-                                <!-- TryHackMe Progress (Spans 12 columns now since it's the only one) -->
-                                <section
-                                        class="md:col-span-12 max-w-4xl mx-auto w-full bg-surface-variant border border-outline-variant rounded-lg p-lg flex flex-col justify-between reveal">
-                                        <div>
-                                                <div class="flex items-center justify-between mb-md">
-                                                        <h2
-                                                                class="font-h3 text-h3 text-on-surface flex items-center gap-xs">
-                                                                <span class="material-symbols-outlined text-primary">
-                                                                        terminal
-                                                                </span>
-                                                                TryHackMe
-                                                        </h2>
-                                                        <span
-                                                                class="flex items-center gap-1 font-label-sm text-label-sm text-secondary-container">
-                                                                <span class="w-2 h-2 rounded-full bg-secondary">
-                                                                </span>
-                                                                Active
-                                                        </span>
-                                                </div>
-                                                <div class="mb-sm">
-                                                        <p
-                                                                class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider mb-unit">
-                                                                Current Rank
-                                                        </p>
-                                                        <p class="font-h2 text-h2 text-on-surface">
-                                                                Pathfinder
-                                                        </p>
-                                                </div>
-                                                <div class="mt-md flex justify-start">
-                                                        <img src="https://tryhackme-badges.s3.amazonaws.com/samihzs249.png"
-                                                                alt="TryHackMe Badge"
-                                                                class="w-full max-w-sm h-auto object-contain hover:scale-105 transition-transform duration-300" />
-                                                </div>
-                                        </div>
-                                        <div
-                                                class="mt-md pt-sm border-t border-outline-variant flex items-center justify-between">
-                                                <p class="font-code text-code text-on-surface-variant">
-                                                        Top 35% Global Ranking • 10 Rooms
-                                                </p>
-                                                <a href="https://tryhackme.com/p/samihzs249?tab=completed-rooms"
-                                                        target="_blank" rel="noopener noreferrer"
-                                                        class="bg-primary text-on-primary font-label-sm text-label-sm px-md py-sm rounded hover:bg-inverse-primary hover:text-on-primary transition-colors flex items-center gap-2">
-                                                        View Profile
-                                                        <span
-                                                                class="material-symbols-outlined text-[16px]">open_in_new</span>
-                                                </a>
-                                        </div>
-                                </section>
-                        </div>
-                </section>
-                <section class="py-xl reveal" id="contact">
-                        <header class="mb-xl text-center md:text-left">
-                                <h2 class="font-h1 text-h1 text-on-surface mb-xs">
-                                        Get In Touch
-                                </h2>
-                                <p class="font-body-lg text-body-lg text-on-surface-variant max-w-3xl">
-                                        Let's discuss cybersecurity, potential opportunities, or collaborative projects.
-                                </p>
-                        </header>
-                        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
-                                <div class="bg-surface-container p-lg rounded-xl border border-surface-variant">
-                                        <h3 class="font-h3 text-h3 text-on-surface mb-md">
-                                                Contact Information
-                                        </h3>
-                                        <div class="flex flex-col gap-md">
-                                                <a class="flex items-center gap-sm text-on-surface-variant hover:text-primary transition-colors"
-                                                        href="mailto:samihzs249@gmail.com">
-                                                        <span class="material-symbols-outlined">
-                                                                mail
-                                                        </span>
-                                                        samihzs249@gmail.com
-                                                </a>
-                                                <a class="flex items-center gap-sm text-on-surface-variant hover:text-primary transition-colors"
-                                                        href="https://www.linkedin.com/in/sami-hzs/" target="_blank">
-                                                        <span class="material-symbols-outlined">
-                                                                link
-                                                        </span>
-                                                        LinkedIn Profile
-                                                </a>
-                                                <a class="flex items-center gap-sm text-on-surface-variant hover:text-primary transition-colors"
-                                                        href="https://github.com/SAMIHZS" target="_blank">
-                                                        <span class="material-symbols-outlined">
-                                                                code
-                                                        </span>
-                                                        GitHub Profile
-                                                </a>
-                                        </div>
-                                </div>
-                                <div class="bg-surface-container p-lg rounded-xl border border-surface-variant">
-                                        <form class="flex flex-col gap-sm" onsubmit="return false;">
-                                                <div>
-                                                        <label class="font-label-sm text-label-sm text-on-surface mb-xs block"
-                                                                for="name">
-                                                                Name
-                                                        </label>
-                                                        <input class="w-full bg-surface-variant border border-outline-variant rounded p-sm text-on-surface focus:outline-none focus:border-primary transition-colors"
-                                                                id="name" name="name" placeholder="Your Name"
-                                                                required="" type="text" />
-                                                </div>
-                                                <div>
-                                                        <label class="font-label-sm text-label-sm text-on-surface mb-xs block"
-                                                                for="email">
-                                                                Email
-                                                        </label>
-                                                        <input class="w-full bg-surface-variant border border-outline-variant rounded p-sm text-on-surface focus:outline-none focus:border-primary transition-colors"
-                                                                id="email" name="email" placeholder="your@email.com"
-                                                                required="" type="email" />
-                                                </div>
-                                                <div>
-                                                        <label class="font-label-sm text-label-sm text-on-surface mb-xs block"
-                                                                for="message">
-                                                                Message
-                                                        </label>
-                                                        <textarea
-                                                                class="w-full bg-surface-variant border border-outline-variant rounded p-sm text-on-surface focus:outline-none focus:border-primary transition-colors"
-                                                                id="message" name="message"
-                                                                placeholder="Your message..." required=""
-                                                                rows="4"></textarea>
-                                                </div>
-                                                <button class="bg-primary text-on-primary font-label-sm text-label-sm px-md py-sm rounded mt-sm hover:bg-inverse-primary hover:text-on-primary transition-colors ease-in-out duration-200"
-                                                        type="submit">
-                                                        Send Message
-                                                </button>
-                                        </form>
-                                </div>
-                        </div>
-                </section>
-        </main>
-        <footer class="bg-slate-950 w-full py-12 border-t border-slate-800 flat font-inter text-xs text-slate-500">
-                <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-4">
-                        <p class="text-sm font-bold text-slate-300 flex items-center gap-2">
-                                <img src="assets/images/icons/favicon.png" alt="SSH Logo"
-                                        class="h-6 w-6 object-contain rounded-full border border-primary/20" />
-                                <span>© 2024 Shaik Sami Hassan. Precision Security &amp; Engineering.</span>
-                        </p>
-                        <div class="flex gap-md">
-                                <a class="text-slate-500 hover:text-emerald-400 transition-colors opacity-80 hover:opacity-100 flex items-center gap-unit"
-                                        href="#">
-                                        <span class="material-symbols-outlined text-[18px]">
-                                                link
-                                        </span>
-                                        LinkedIn
-                                </a>
-                                <a class="text-slate-500 hover:text-emerald-400 transition-colors opacity-80 hover:opacity-100 flex items-center gap-unit"
-                                        href="#">
-                                        <span class="material-symbols-outlined text-[18px]">
-                                                code
-                                        </span>
-                                        GitHub
-                                </a>
-                                <a class="text-slate-500 hover:text-emerald-400 transition-colors opacity-80 hover:opacity-100 flex items-center gap-unit"
-                                        href="#">
-                                        <span class="material-symbols-outlined text-[18px]">
-                                                terminal
-                                        </span>
-                                        TryHackMe
-                                </a>
-                                <a class="text-slate-500 hover:text-emerald-400 transition-colors opacity-80 hover:opacity-100 flex items-center gap-unit"
-                                        href="#">
-                                        <span class="material-symbols-outlined text-[18px]">
-                                                mail
-                                        </span>
-                                        Email
-                                </a>
-                        </div>
-                </div>
-        </footer>
-        <div class="fixed inset-0 z-[100] hidden bg-black/90 backdrop-blur-sm flex items-center justify-center opacity-0 transition-opacity duration-300"
-                id="certModal">
-                <div class="relative w-full max-w-5xl p-4 flex flex-col items-center">
-                        <button class="absolute top-4 right-4 text-white hover:text-primary transition-colors bg-black/50 p-2 rounded-full"
-                                id="closeModal">
-                                <span class="material-symbols-outlined text-3xl">
-                                        close
-                                </span>
-                        </button>
-                        <div class="relative flex items-center justify-center w-full">
-                                <button class="absolute left-0 md:-left-12 text-white hover:text-primary p-2 bg-black/50 rounded-full transition-colors hidden md:block"
-                                        id="prevCert">
-                                        <span class="material-symbols-outlined text-4xl">
-                                                chevron_left
-                                        </span>
-                                </button>
-                                <img alt="Certificate"
-                                        class="max-h-[85vh] w-auto max-w-full object-contain rounded border border-[#334155] shadow-2xl transition-transform duration-300 cursor-zoom-in"
-                                        id="modalImg" loading="lazy" src="" />
-                                <button class="absolute right-0 md:-right-12 text-white hover:text-primary p-2 bg-black/50 rounded-full transition-colors hidden md:block"
-                                        id="nextCert">
-                                        <span class="material-symbols-outlined text-4xl">
-                                                chevron_right
-                                        </span>
-                                </button>
-                        </div>
-                        <div class="flex justify-between w-full md:hidden mt-4 px-8">
-                                <button class="text-white hover:text-primary p-2 bg-slate-800 rounded-full transition-colors"
-                                        id="prevCertMob">
-                                        <span class="material-symbols-outlined text-3xl">
-                                                chevron_left
-                                        </span>
-                                </button>
-                                <button class="text-white hover:text-primary p-2 bg-slate-800 rounded-full transition-colors"
-                                        id="nextCertMob">
-                                        <span class="material-symbols-outlined text-3xl">
-                                                chevron_right
-                                        </span>
-                                </button>
-                        </div>
-                </div>
+  <!-- Site Header (Single Clean Sticky Masthead) -->
+  <header class="site-header" role="banner">
+    <div class="container nav-container">
+      <a href="#home" class="site-logo" aria-label="Shaik Sami Hassan Home">
+        <div class="logo-wordmark">
+          <div class="logo-brand-mark">SSH</div>
+          <div class="logo-text-group">
+            <span class="logo-title">SHAIK SAMI HASSAN</span>
+            <span class="logo-subtitle">Cybersecurity &bull; Application Security</span>
+          </div>
         </div>
-        <script src="assets/js/script.js">
-        </script>
+      </a>
+
+      <nav aria-label="Main Navigation">
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#certifications" class="nav-link">Credentials</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+          <li class="nav-mobile-cta">
+            <a href="assets/resume/resume.pdf" class="btn btn-primary btn-sm" target="_blank" rel="noopener noreferrer">
+              Resume (PDF)
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="assets/resume/resume.pdf" class="btn btn-secondary btn-sm nav-desktop-cta" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" class="btn-icon" aria-hidden="true">
+            <path
+              d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z" />
+          </svg>
+          Resume
+        </a>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navMenu">
+          <div class="nav-toggle-icon">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- HERO SECTION (Canvas Warm Rung 3) -->
+    <section class="section hero-band hero-band-pattern" id="home">
+      <div class="container">
+        <div class="hero-grid">
+          <!-- Left Column: Editorial Headline & Introduction -->
+          <div class="hero-content">
+            <div class="hero-eyebrow">
+              CYBERSECURITY STUDENT &amp; ENTHUSIAST
+            </div>
+
+            <div class="hero-headline-group">
+              <h1 class="hero-title">
+                Curious by nature. Security-driven by passion.
+              </h1>
+              <!-- Oracle System's Only Ornament: 40x4px Gold Bar -->
+              <div class="hero-eyebrow-rule" aria-hidden="true"></div>
+            </div>
+
+            <p class="hero-lead">
+              I'm <strong>Shaik Sami Hassan</strong>, a BCA (Hons.) student passionate about cybersecurity, security
+              analysis and engineering safer digital systems. I enjoy exploring vulnerabilities, investigating security
+              threats and building projects that solve practical problems.
+            </p>
+
+            <div class="hero-cta-group">
+              <a href="#projects" class="btn btn-primary">
+                Explore My Work
+                <svg viewBox="0 0 24 24" class="btn-icon">
+                  <path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z" />
+                </svg>
+              </a>
+              <a href="assets/resume/resume.pdf" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" class="btn-icon">
+                  <path
+                    d="M19 19H5V5h7V3H5c-1.11 0-2 .9-2 2v14c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z" />
+                </svg>
+                View Resume
+              </a>
+            </div>
+
+            <div class="hero-social-links">
+              <a href="https://github.com/SAMIHZS" class="social-link" target="_blank" rel="noopener noreferrer"
+                aria-label="GitHub Profile">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
+                </svg>
+                GitHub
+              </a>
+              <a href="https://www.linkedin.com/in/sami-hzs/" class="social-link" target="_blank"
+                rel="noopener noreferrer" aria-label="LinkedIn Profile">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.79M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+                </svg>
+                LinkedIn
+              </a>
+              <a href="https://tryhackme.com/p/samihzs249" class="social-link" target="_blank" rel="noopener noreferrer"
+                aria-label="TryHackMe Profile">
+                <svg viewBox="0 0 24 24">
+                  <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+                </svg>
+                TryHackMe
+              </a>
+              <a href="mailto:samihzs249@gmail.com" class="social-link" aria-label="Direct Email Contact">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
+                </svg>
+                samihzs249@gmail.com
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Column: Organic Portrait -->
+          <div class="hero-portrait-wrap">
+            <img src="assets/images/portrait-placeholder.jpeg" alt="Shaik Sami Hassan" class="hero-portrait-organic"
+              width="1003" height="1254" />
+          </div>
+        </div>
+
+        <!-- Telemetry Summary Bar (Claude-style feature strip) -->
+        <div class="telemetry-bar">
+          <div class="telemetry-item">
+            <span class="telemetry-num">4</span>
+            <span class="telemetry-label">Security Investigations</span>
+          </div>
+          <div class="telemetry-item">
+            <span class="telemetry-num">12</span>
+            <span class="telemetry-label">Verified Certifications</span>
+          </div>
+          <div class="telemetry-item">
+            <span class="telemetry-num">200</span>
+            <span class="telemetry-label">Automated Tests (SIH 2026)</span>
+          </div>
+          <div class="telemetry-item">
+            <span class="telemetry-num">2027</span>
+            <span class="telemetry-label">BCA (Hons.) Graduation</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION (Canvas White Rung 0) -->
+    <section class="section section-band-white" id="about">
+      <div class="container">
+        <header class="section-header">
+          <div class="section-eyebrow">Profile &amp; Focus</div>
+          <h2 class="section-title">About Me</h2>
+          <p class="section-description">
+            A student grounded in technical curiosity, practical security investigation, and defensive system design.
+          </p>
+        </header>
+
+        <div class="about-grid">
+          <div class="about-text">
+            <p>
+              I'm a Bachelor of Computer Applications student with a growing focus on cybersecurity and secure
+              technology. My interests span security analysis, application security, vulnerability assessment and
+              privacy-focused engineering.
+            </p>
+            <p>
+              Through internship assignments, hackathon projects and independent exploration, I've been developing
+              practical experience in identifying security weaknesses, analysing suspicious activity and understanding
+              how secure systems should be designed.
+            </p>
+            <p>
+              I'm particularly interested in how security engineering and emerging AI technologies can work together to
+              build safer digital experiences.
+            </p>
+          </div>
+
+          <div class="about-pillars">
+            <div class="pillar-item">
+              <div class="pillar-icon">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm0 10.99h7c-.53 4.12-3.28 7.79-7 8.94V12H5V6.3l7-3.11v8.8z" />
+                </svg>
+              </div>
+              <div class="pillar-content">
+                <h4>Security Analysis &amp; Vulnerability Assessment</h4>
+                <p>Read-only audits of web configurations, HTTP security headers, and network service exposure.</p>
+              </div>
+            </div>
+
+            <div class="pillar-item">
+              <div class="pillar-icon">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
+                </svg>
+              </div>
+              <div class="pillar-content">
+                <h4>Threat Investigation &amp; Email Forensics</h4>
+                <p>Dissecting email headers, SPF/DKIM/DMARC records, and sender infrastructure to spot phishing.</p>
+              </div>
+            </div>
+
+            <div class="pillar-item">
+              <div class="pillar-icon">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z" />
+                </svg>
+              </div>
+              <div class="pillar-content">
+                <h4>Privacy &amp; Browser Security Engineering</h4>
+                <p>Building client-side privacy guardrails, WebAssembly computer vision, and action validation
+                  firewalls.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE SECTION (Canvas Soft Rung 1) -->
+    <section class="section section-band-soft" id="experience">
+      <div class="container">
+        <header class="section-header">
+          <div class="section-eyebrow">Practical Journey</div>
+          <h2 class="section-title">Verified Experience</h2>
+          <p class="section-description">
+            Structured internships, practical job simulations, and competitive hackathon projects.
+          </p>
+        </header>
+
+        <div class="timeline">
+          <!-- Future Interns -->
+          <div class="timeline-item">
+            <div class="timeline-bullet">
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M20 6h-4V4c0-1.11-.89-2-2-2h-4c-1.11 0-2 .89-2 2v2H4c-1.11 0-1.99.89-1.99 2L2 19c0 1.11.89 2 2 2h16c1.11 0 2-.89 2-2V8c0-1.11-.89-2-2-2zm-6 0h-4V4h4v2z" />
+              </svg>
+            </div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <div>
+                  <h3 class="timeline-role">Cyber Security Intern</h3>
+                  <div class="timeline-org">Future Interns</div>
+                </div>
+                <div class="timeline-period">April 2026 &ndash; May 2026</div>
+              </div>
+
+              <p>
+                Completed a one-month cybersecurity internship involving structured, practical security assignments
+                covering website vulnerability assessment, email security investigation and API security risk analysis.
+              </p>
+
+              <div class="project-tags">
+                <span class="tag">Vulnerability Assessment</span>
+                <span class="tag">Email Header Forensics</span>
+                <span class="tag">API Risk Analysis</span>
+                <span class="tag">Kali Linux</span>
+                <span class="tag">Security Documentation</span>
+              </div>
+
+              <div class="timeline-links">
+                <a href="#certifications" class="btn btn-outline btn-sm"
+                  data-cert-trigger="assets/images/certifications/future_interns_completion.webp">
+                  <svg viewBox="0 0 24 24" class="btn-icon">
+                    <path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z" />
+                  </svg>
+                  Internship Completion Certificate
+                </a>
+                <a href="#certifications" class="btn btn-outline btn-sm"
+                  data-cert-trigger="assets/images/certifications/future_interns_lor.webp">
+                  <svg viewBox="0 0 24 24" class="btn-icon">
+                    <path
+                      d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z" />
+                  </svg>
+                  Letter of Recommendation
+                </a>
+                <a href="projects/vulnerability-assessment.html" class="btn btn-secondary btn-sm">Case 1: Web Assessment
+                  &rarr;</a>
+                <a href="projects/email-security-analysis.html" class="btn btn-secondary btn-sm">Case 2: Email Analysis
+                  &rarr;</a>
+                <a href="projects/api-security-analysis.html" class="btn btn-secondary btn-sm">Case 3: API Security
+                  &rarr;</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Deloitte Australia / Forage -->
+          <div class="timeline-item">
+            <div class="timeline-bullet">
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 14l-5-5 1.41-1.41L12 14.17l7.59-7.59L21 8l-9 9z" />
+              </svg>
+            </div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <div>
+                  <h3 class="timeline-role">Deloitte Australia Cyber Job Simulation</h3>
+                  <div class="timeline-org">Forage (Virtual Experience)</div>
+                </div>
+                <div class="timeline-period">June 2025</div>
+              </div>
+
+              <p>
+                Completed practical tasks in cybersecurity operations, threat analysis, and risk mitigation simulating a
+                real-world corporate environment. Reviewed incident triage procedures, observed communication protocols,
+                and practiced defensive mitigation recommendations.
+              </p>
+
+              <div class="project-tags">
+                <span class="tag">Threat Analysis</span>
+                <span class="tag">Security Operations</span>
+                <span class="tag">Risk Mitigation</span>
+                <span class="tag">Corporate Simulation</span>
+              </div>
+
+              <div class="timeline-links">
+                <a href="#certifications" class="btn btn-outline btn-sm"
+                  data-cert-trigger="assets/images/certifications/deloitte_cyber_simulation.webp">
+                  <svg viewBox="0 0 24 24" class="btn-icon">
+                    <path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z" />
+                  </svg>
+                  View Completion Certificate
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Smart India Hackathon -->
+          <div class="timeline-item">
+            <div class="timeline-bullet">
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+              </svg>
+            </div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <div>
+                  <h3 class="timeline-role">Team Leader &bull; Smart India Hackathon</h3>
+                  <div class="timeline-org">National Hackathon Track</div>
+                </div>
+                <div class="timeline-period">2025 &ndash; 2026</div>
+              </div>
+
+              <p>
+                Led collegiate development teams across multiple hackathons. Selected in the internal college hackathon
+                and advanced to the regional level for SIH 2025. In SIH 2026, spearheaded team submission
+                <code>SIH26171</code>, authoring the core architecture, privacy controls, and 200 automated tests
+                (<code>P1&ndash;P200</code>) for a privacy-preserving browser AI assistant.
+              </p>
+
+              <div class="project-tags">
+                <span class="tag">Leadership</span>
+                <span class="tag">Technical Architecture</span>
+                <span class="tag">Privacy Engineering</span>
+                <span class="tag">Rapid Prototyping</span>
+              </div>
+
+              <div class="timeline-links">
+                <a href="projects/sih2026.html" class="btn btn-secondary btn-sm">SIH 2026 Detailed Case Study &rarr;</a>
+                <a href="#certifications" class="btn btn-outline btn-sm"
+                  data-cert-trigger="assets/images/certifications/sih_2025_regional_selection.webp">SIH 2025 Regional Selection Certificate</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION SECTION (Canvas Tint Rung 2) -->
+    <section class="section section-band-tint" id="education">
+      <div class="container container-narrow">
+        <header class="section-header">
+          <div class="section-eyebrow">Academic Background</div>
+          <h2 class="section-title">Education</h2>
+          <p class="section-description">
+            Foundational computer science principles, system architectures, and security coursework.
+          </p>
+        </header>
+
+        <div class="education-card">
+          <div class="education-header">
+            <div>
+              <h3 class="degree-title">Bachelor of Computer Applications (Honours)</h3>
+              <div class="institution-name">Gayatri Vidya Parishad College for Degree and PG Courses (Autonomous)</div>
+              <p class="text-sm text-muted">Affiliated to Andhra University &bull; Visakhapatnam, Andhra Pradesh, India
+              </p>
+            </div>
+            <div class="education-meta">
+              <span class="badge badge-blue">Expected Graduation: 2027</span>
+            </div>
+          </div>
+
+          <p>
+            Pursuing advanced studies in computer applications with rigorous coursework in systems architecture,
+            networking protocols, database management, and programming fundamentals. Actively applying theoretical
+            knowledge to independent security assessments, laboratory exercises, and software development.
+          </p>
+
+          <div>
+            <h4 class="text-sm font-mono text-muted" style="margin-bottom: var(--space-xs); text-transform: uppercase;">
+              Core Coursework</h4>
+            <div class="education-details">
+              <span class="tag">Computer Networks</span>
+              <span class="tag">Operating Systems</span>
+              <span class="tag">Database Management (SQL)</span>
+              <span class="tag">Data Communications</span>
+              <span class="tag">C Programming</span>
+              <span class="tag">Python</span>
+              <span class="tag">Software Engineering</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TECHNICAL SKILLS SECTION (Canvas White Rung 0) -->
+    <section class="section section-band-white" id="skills">
+      <div class="container">
+        <header class="section-header">
+          <div class="section-eyebrow">Core Competencies</div>
+          <h2 class="section-title">Technical Skills</h2>
+          <p class="section-description">
+            Organized by functional domains. Proficiencies reflect hands-on lab practice and project implementations
+            rather than exaggerated claims.
+          </p>
+        </header>
+
+        <div class="skills-grid">
+          <!-- Cluster 1: Networking & Systems -->
+          <div class="skill-cluster">
+            <div class="cluster-header">
+              <div class="cluster-icon">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M4 1h16a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1m0 8h16a1 1 0 0 1 1 1v.67l-2.5-1.11l-6.5 2.88V15H3a1 1 0 0 1-1-1v-4a1 1 0 0 1 1-1M8 5h1V3H8zm0 8h1v-2H8z" />
+                </svg>
+              </div>
+              <h3 class="cluster-title">Networking &amp; Systems</h3>
+            </div>
+            <ul class="skill-list">
+              <li class="skill-item"><span class="skill-name">Computer Networking</span><span
+                  class="skill-level">Foundational</span></li>
+              <li class="skill-item"><span class="skill-name">TCP/IP &amp; OSI Models</span><span
+                  class="skill-level">Practicing</span></li>
+              <li class="skill-item"><span class="skill-name">DNS &amp; Protocol Architecture</span><span
+                  class="skill-level">Hands-on</span></li>
+              <li class="skill-item"><span class="skill-name">HTTP / HTTPS &amp; TLS</span><span
+                  class="skill-level">Hands-on</span></li>
+              <li class="skill-item"><span class="skill-name">Linux Command Line &amp; Bash</span><span
+                  class="skill-level">Practicing</span></li>
+              <li class="skill-item"><span class="skill-name">System Administration Basics</span><span
+                  class="skill-level">Familiar</span></li>
+            </ul>
+          </div>
+
+          <!-- Cluster 2: Security Analysis -->
+          <div class="skill-cluster">
+            <div class="cluster-header">
+              <div class="cluster-icon">
+                <svg viewBox="0 0 24 24">
+                  <path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z" />
+                </svg>
+              </div>
+              <h3 class="cluster-title">Security Analysis</h3>
+            </div>
+            <ul class="skill-list">
+              <li class="skill-item"><span class="skill-name">Vulnerability Assessment (Read-Only)</span><span
+                  class="skill-level">Hands-on exposure</span></li>
+              <li class="skill-item"><span class="skill-name">Nmap (Reconnaissance &amp; Port Scans)</span><span
+                  class="skill-level">Practicing</span></li>
+              <li class="skill-item"><span class="skill-name">Wireshark (Packet Inspection)</span><span
+                  class="skill-level">Foundational</span></li>
+              <li class="skill-item"><span class="skill-name">Email Header Forensics (SPF/DKIM/DMARC)</span><span
+                  class="skill-level">Hands-on exposure</span></li>
+              <li class="skill-item"><span class="skill-name">Security Header Analysis</span><span
+                  class="skill-level">Practicing</span></li>
+              <li class="skill-item"><span class="skill-name">API Security Testing (Postman)</span><span
+                  class="skill-level">Hands-on exposure</span></li>
+              <li class="skill-item"><span class="skill-name">Burp Suite Community</span><span
+                  class="skill-level">Familiar</span></li>
+            </ul>
+          </div>
+
+          <!-- Cluster 3: Security Operations -->
+          <div class="skill-cluster">
+            <div class="cluster-header">
+              <div class="cluster-icon">
+                <svg viewBox="0 0 24 24">
+                  <path d="M3 13h2v-2H3v2zm0 4h2v-2H3v2zm0-8h2V7H3v2zm4 4h14v-2H7v2zm0 4h14v-2H7v2zM7 7v2h14V7H7z" />
+                </svg>
+              </div>
+              <h3 class="cluster-title">Security Operations (SOC)</h3>
+            </div>
+            <ul class="skill-list">
+              <li class="skill-item"><span class="skill-name">SIEM Principles &amp; Architecture</span><span
+                  class="skill-level">Conceptual</span></li>
+              <li class="skill-item"><span class="skill-name">Security Monitoring Methodologies</span><span
+                  class="skill-level">Foundational</span></li>
+              <li class="skill-item"><span class="skill-name">Threat Investigation Basics</span><span
+                  class="skill-level">Practicing</span></li>
+              <li class="skill-item"><span class="skill-name">Incident Triage Fundamentals</span><span
+                  class="skill-level">Corporate Simulation</span></li>
+              <li class="skill-item"><span class="skill-name">MITRE ATT&amp;CK Framework Awareness</span><span
+                  class="skill-level">Foundational</span></li>
+              <li class="skill-item"><span class="skill-name">Risk Assessment &amp; Remediation Docs</span><span
+                  class="skill-level">Practicing</span></li>
+            </ul>
+          </div>
+
+          <!-- Cluster 4: Programming & Automation -->
+          <div class="skill-cluster">
+            <div class="cluster-header">
+              <div class="cluster-icon">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M9.4 16.6L4.8 12l4.6-4.6L8 6l-6 6 6 6 1.4-1.4zm5.2 0l4.6-4.6-4.6-4.6L16 6l6 6-6 6-1.4-1.4z" />
+                </svg>
+              </div>
+              <h3 class="cluster-title">Programming &amp; Automation</h3>
+            </div>
+            <ul class="skill-list">
+              <li class="skill-item"><span class="skill-name">Python (Security Scripting)</span><span
+                  class="skill-level">Practicing</span></li>
+              <li class="skill-item"><span class="skill-name">C (Academic Algorithms)</span><span
+                  class="skill-level">Foundational</span></li>
+              <li class="skill-item"><span class="skill-name">Java Fundamentals</span><span
+                  class="skill-level">Familiar</span></li>
+              <li class="skill-item"><span class="skill-name">JavaScript (ES6+ &amp; Extensions)</span><span
+                  class="skill-level">Hands-on</span></li>
+              <li class="skill-item"><span class="skill-name">SQL (Data Querying &amp; Sanitization)</span><span
+                  class="skill-level">Foundational</span></li>
+              <li class="skill-item"><span class="skill-name">Git &amp; GitHub Workflows</span><span
+                  class="skill-level">Practicing</span></li>
+            </ul>
+          </div>
+
+          <!-- Cluster 5: Infrastructure & Cloud -->
+          <div class="skill-cluster">
+            <div class="cluster-header">
+              <div class="cluster-icon">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M19.35 10.04C18.67 6.59 15.64 4 12 4 9.11 4 6.6 5.64 5.35 8.04 2.34 8.36 0 10.91 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96z" />
+                </svg>
+              </div>
+              <h3 class="cluster-title">Infrastructure &amp; Cloud</h3>
+            </div>
+            <ul class="skill-list">
+              <li class="skill-item"><span class="skill-name">Docker Basics</span><span
+                  class="skill-level">Foundational</span></li>
+              <li class="skill-item"><span class="skill-name">Basic Linux Server Administration</span><span
+                  class="skill-level">Practicing</span></li>
+              <li class="skill-item"><span class="skill-name">Oracle Cloud Infrastructure (Free Tier)</span><span
+                  class="skill-level">Familiar</span></li>
+              <li class="skill-item"><span class="skill-name">Virtual Private Networks (WireGuard)</span><span
+                  class="skill-level">Hands-on</span></li>
+              <li class="skill-item"><span class="skill-name">Chrome Extension Manifest V3</span><span
+                  class="skill-level">Hands-on</span></li>
+              <li class="skill-item"><span class="skill-name">WebAssembly (Client Runtimes)</span><span
+                  class="skill-level">Hands-on</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED PROJECTS SECTION (Canvas Soft Rung 1) -->
+    <section class="section section-band-soft" id="projects">
+      <div class="container">
+        <header class="section-header">
+          <div class="section-eyebrow">Practical Engineering &amp; Research</div>
+          <h2 class="section-title">Featured Projects</h2>
+          <p class="section-description">
+            Selected projects demonstrating applied methodologies in privacy engineering, vulnerability assessment,
+            email forensics, and API security.
+          </p>
+        </header>
+
+        <div class="projects-grid">
+          <!-- Featured Project 1: SIH2026 -->
+          <article class="project-card featured-primary">
+            <div>
+              <div class="project-card-header">
+                <span class="project-category">AI Security &bull; Privacy Engineering</span>
+                <span class="badge badge-emerald">SIH 2026 Submission</span>
+              </div>
+
+              <h3 class="project-title">Privacy-Preserving Browser AI Assistant</h3>
+              <div class="project-org">Smart India Hackathon 2026 (SIH26171) &bull; Team Leader &amp; Primary Developer
+              </div>
+
+              <p class="project-desc">
+                A browser automation assistant designed to make AI-powered web tasks safer by processing sensitive
+                visual data locally, redacting faces/PII before model transmission, and restricting automation through
+                an authoritative action firewall.
+              </p>
+
+              <ul class="project-highlights">
+                <li>On-device WebAssembly face detection (MediaPipe) &amp; local OCR (Tesseract.js).</li>
+                <li>Monotonic ElementRegistry prevents dynamic CSS/XPath injection attacks.</li>
+                <li>200 automated tests (P1&ndash;P200) passing &amp; real-Chrome zero-leak verification.</li>
+              </ul>
+
+              <div class="project-tags">
+                <span class="tag">Chrome Manifest V3</span>
+                <span class="tag">WebAssembly</span>
+                <span class="tag">MediaPipe</span>
+                <span class="tag">Tesseract.js</span>
+                <span class="tag">Action Firewall</span>
+                <span class="tag">Puppeteer</span>
+              </div>
+            </div>
+
+            <div class="project-actions">
+              <a href="projects/sih2026.html" class="btn btn-primary btn-sm">Read Case Study &rarr;</a>
+              <a href="https://github.com/SAMIHZS/SIH2026" class="btn btn-outline btn-sm" target="_blank"
+                rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" class="btn-icon">
+                  <path
+                    d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
+                </svg>
+                GitHub
+              </a>
+            </div>
+          </article>
+
+          <!-- Featured Project 2: Website Vulnerability Assessment -->
+          <article class="project-card">
+            <div>
+              <div class="project-card-header">
+                <span class="project-category">Vulnerability Assessment &bull; Web Security</span>
+                <span class="badge badge-blue">Future Interns Task 01</span>
+              </div>
+
+              <h3 class="project-title">Website Security Assessment</h3>
+              <div class="project-org">Future Interns Cyber Security Internship</div>
+
+              <p class="project-desc">
+                A practical, read-only security assessment focused on identifying common web security weaknesses,
+                evaluating active services, and analyzing HTTP response headers on authorized infrastructure.
+              </p>
+
+              <ul class="project-highlights">
+                <li>Network reconnaissance and exposed service discovery via Nmap.</li>
+                <li>Identified missing security headers: CSP, X-Frame-Options, X-Content-Type.</li>
+                <li>Evaluated transport security and verified HTTP-to-HTTPS redirect behaviors.</li>
+              </ul>
+
+              <div class="project-tags">
+                <span class="tag">Kali Linux</span>
+                <span class="tag">Nmap</span>
+                <span class="tag">SecurityHeaders.com</span>
+                <span class="tag">DevTools</span>
+                <span class="tag">Curl</span>
+              </div>
+            </div>
+
+            <div class="project-actions">
+              <a href="projects/vulnerability-assessment.html" class="btn btn-primary btn-sm">Read Case Study &rarr;</a>
+              <a href="https://github.com/SAMIHZS/FUTURE_CS_01" class="btn btn-outline btn-sm" target="_blank"
+                rel="noopener noreferrer">GitHub</a>
+            </div>
+          </article>
+
+          <!-- Featured Project 3: Email Security Analysis -->
+          <article class="project-card">
+            <div>
+              <div class="project-card-header">
+                <span class="project-category">Email Forensics &bull; Threat Analysis</span>
+                <span class="badge badge-blue">Future Interns Task 02</span>
+              </div>
+
+              <h3 class="project-title">Email Security Analysis &amp; Phishing Investigation</h3>
+              <div class="project-org">Future Interns Cyber Security Internship</div>
+
+              <p class="project-desc">
+                Forensic investigation analyzing raw RFC 5322 headers, cryptographic signatures, and DNS infrastructure
+                across real-world and simulated email samples to establish clear analyst verdicts.
+              </p>
+
+              <ul class="project-highlights">
+                <li>SPF, DKIM, and DMARC record evaluation using terminal tools (dig, whois).</li>
+                <li>Traced Brand Impersonation (UPS lure) to unregistered NXDOMAIN infrastructure.</li>
+                <li>Identified contextual mismatch anomalies on compromised sender domains.</li>
+              </ul>
+
+              <div class="project-tags">
+                <span class="tag">SPF / DKIM / DMARC</span>
+                <span class="tag">DNS Forensics</span>
+                <span class="tag">Header Analysis</span>
+                <span class="tag">Kali Linux</span>
+                <span class="tag">grep &amp; dig</span>
+              </div>
+            </div>
+
+            <div class="project-actions">
+              <a href="projects/email-security-analysis.html" class="btn btn-primary btn-sm">Read Case Study &rarr;</a>
+              <a href="https://github.com/SAMIHZS/FUTURE_CS_02" class="btn btn-outline btn-sm" target="_blank"
+                rel="noopener noreferrer">GitHub</a>
+            </div>
+          </article>
+
+          <!-- Featured Project 4: API Security Risk Analysis -->
+          <article class="project-card">
+            <div>
+              <div class="project-card-header">
+                <span class="project-category">API Security &bull; Application Security</span>
+                <span class="badge badge-blue">Future Interns Task 03</span>
+              </div>
+
+              <h3 class="project-title">API Security Risk Analysis</h3>
+              <div class="project-org">Future Interns Cyber Security Internship</div>
+
+              <p class="project-desc">
+                A read-only API security assessment evaluating authentication enforcement, object-level access controls,
+                input sanitization, error responses, and endpoint visibility against the ReqRes demo API.
+              </p>
+
+              <ul class="project-highlights">
+                <li>Structured Postman test collections evaluating REST endpoint responses.</li>
+                <li>Documented BOLA observation regarding predictable sequential resource IDs.</li>
+                <li>Verified clean error handling and absence of debug stack trace leakage.</li>
+              </ul>
+
+              <div class="project-tags">
+                <span class="tag">Postman</span>
+                <span class="tag">REST API</span>
+                <span class="tag">OWASP API Security</span>
+                <span class="tag">BOLA Analysis</span>
+                <span class="tag">Manual Testing</span>
+              </div>
+            </div>
+
+            <div class="project-actions">
+              <a href="projects/api-security-analysis.html" class="btn btn-primary btn-sm">Read Case Study &rarr;</a>
+              <a href="https://github.com/SAMIHZS/FUTURE_CS_03" class="btn btn-outline btn-sm" target="_blank"
+                rel="noopener noreferrer">GitHub</a>
+            </div>
+          </article>
+        </div>
+
+        <!-- OTHER PROJECTS & EXPLORATIONS -->
+        <div style="margin-top: var(--space-4xl);">
+          <div class="section-eyebrow">Other Builds &amp; Explorations</div>
+          <h3 style="font-size: 1.5rem; margin-bottom: var(--space-md);">Collaborative &amp; Software Projects</h3>
+          <p class="text-secondary" style="max-width: 680px; margin-bottom: var(--space-lg);">
+            Additional engineering builds, hackathon experiments, and ongoing projects.
+          </p>
+
+          <div class="other-projects-grid">
+            <!-- PANDORA -->
+            <div class="other-card">
+              <div>
+                <div class="project-card-header">
+                  <span class="project-category">Hackathon Prototype</span>
+                  <span class="badge badge-neutral">Unfinished</span>
+                </div>
+                <h4 style="font-size: 1.15rem; margin-bottom: var(--space-xs);">PANDORA — Secure Collaboration Platform
+                </h4>
+                <p class="text-sm text-secondary" style="margin-bottom: var(--space-md);">
+                  An early-stage hackathon project exploring the concept of a secure organizational platform with RBAC,
+                  encryption, and audit logging. While we encountered implementation challenges that left it incomplete,
+                  it provided foundational lessons in secure systems design.
+                </p>
+              </div>
+              <a href="https://github.com/SAMIHZS/PANDORA" class="btn btn-outline btn-sm" target="_blank"
+                rel="noopener noreferrer">Explore Repository</a>
+            </div>
+
+            <!-- Attendance Management System / BCA Student Hub -->
+            <div class="other-card">
+              <div>
+                <div class="project-card-header">
+                  <span class="project-category">Full-Stack Development</span>
+                  <span class="badge badge-emerald">Software Project</span>
+                </div>
+                <h4 style="font-size: 1.15rem; margin-bottom: var(--space-xs);">Attendance Management System</h4>
+                <p class="text-sm text-secondary" style="margin-bottom: var(--space-md);">
+                  A web-based portal developed to support student, teacher, and administrative workflows for attendance
+                  tracking, session management, and reporting built on modern web technologies.
+                </p>
+                <div class="project-tags">
+                  <span class="tag">React</span>
+                  <span class="tag">Node.js</span>
+                  <span class="tag">Express</span>
+                  <span class="tag">PostgreSQL</span>
+                </div>
+              </div>
+              <a href="https://github.com/SAMIHZS/ATTENDANCE-SYSTEM" class="btn btn-outline btn-sm" target="_blank"
+                rel="noopener noreferrer">Explore Repository</a>
+            </div>
+
+            <!-- Real-Time Multiplayer Mafia Game -->
+            <div class="other-card">
+              <div>
+                <div class="project-card-header">
+                  <span class="project-category">Real-Time Web Application</span>
+                  <span class="badge badge-emerald">Software Project</span>
+                </div>
+                <h4 style="font-size: 1.15rem; margin-bottom: var(--space-xs);">Real-Time Multiplayer Mafia Game</h4>
+                <p class="text-sm text-secondary" style="margin-bottom: var(--space-md);">
+                  A real-time multiplayer social deduction game featuring dynamic role assignment, private player
+                  channels, real-time voting phases, and synchronized game states using WebSockets.
+                </p>
+                <div class="project-tags">
+                  <span class="tag">Node.js</span>
+                  <span class="tag">Socket.IO</span>
+                  <span class="tag">Express</span>
+                  <span class="tag">Vanilla JS</span>
+                </div>
+              </div>
+              <a href="https://github.com/SAMIHZS/mafia-game" class="btn btn-outline btn-sm" target="_blank"
+                rel="noopener noreferrer">Explore Repository</a>
+            </div>
+
+            <!-- SARA AI: Strict Privacy Protected -->
+            <div class="other-card">
+              <div>
+                <div class="project-card-header">
+                  <span class="project-category">Personal Project</span>
+                  <span class="badge badge-blue">In Development</span>
+                </div>
+                <h4 style="font-size: 1.15rem; margin-bottom: var(--space-xs);">SARA &mdash; Personal AI Assistant</h4>
+                <p class="text-sm text-secondary" style="margin-bottom: var(--space-md);">
+                  An ongoing personal project exploring the vision of an intelligent, persistent AI assistant designed
+                  to understand user context, assist with everyday tasks and create a more seamless interaction between
+                  humans and technology.
+                </p>
+              </div>
+              <span class="text-xs text-muted font-mono" style="margin-top: auto;">Private Personal Repository</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACHIEVEMENTS SECTION (Canvas Warm Rung 3) -->
+    <section class="section section-band-warm" id="achievements">
+      <div class="container container-narrow">
+        <header class="section-header">
+          <div class="section-eyebrow">Milestones &amp; Honors</div>
+          <h2 class="section-title">Achievements</h2>
+          <p class="section-description">
+            Documented participations, hackathon selections, and internship honors.
+          </p>
+        </header>
+
+        <div style="display: flex; flex-direction: column; gap: var(--space-md);">
+          <div class="card" style="padding: var(--space-lg);">
+            <div
+              style="display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: var(--space-xs);">
+              <h4 style="color: var(--text-primary); font-size: 1.1rem;">Smart India Hackathon 2026</h4>
+              <span class="badge badge-emerald">Team Leader &bull; SIH26171</span>
+            </div>
+            <p class="text-sm text-secondary" style="margin-top: var(--space-xs);">
+              Selected in the internal college hackathon and submitted <code>SIH26171</code>: Privacy-Preserving Browser
+              AI Assistant, serving as Team Leader and Primary Developer.
+            </p>
+          </div>
+
+          <div class="card" style="padding: var(--space-lg);">
+            <div
+              style="display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: var(--space-xs);">
+              <h4 style="color: var(--text-primary); font-size: 1.1rem;">Smart India Hackathon 2025 Regional Selection
+              </h4>
+              <span class="badge badge-blue">Regional Selection Certificate</span>
+            </div>
+            <p class="text-sm text-secondary" style="margin-top: var(--space-xs);">
+              Awarded Certificate of Appreciation for participating in the internal college hackathon and selected to
+              the Regional-Level Smart India Hackathon 2025 at Gayatri Vidya Parishad College.
+            </p>
+          </div>
+
+          <div class="card" style="padding: var(--space-lg);">
+            <div
+              style="display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: var(--space-xs);">
+              <h4 style="color: var(--text-primary); font-size: 1.1rem;">Future Interns Internship Completion &amp;
+                Letter of Recommendation</h4>
+              <span class="badge badge-emerald">Completed</span>
+            </div>
+            <p class="text-sm text-secondary" style="margin-top: var(--space-xs);">
+              Completed 1-month Cyber Security Internship, earning a Certificate of Completion and an official Letter of
+              Recommendation highlighting structured vulnerability reporting.
+            </p>
+          </div>
+
+          <div class="card" style="padding: var(--space-lg);">
+            <div
+              style="display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: var(--space-xs);">
+              <h4 style="color: var(--text-primary); font-size: 1.1rem;">24-Hour Hogwarts Hackathon</h4>
+              <span class="badge badge-neutral">Certificate of Participation</span>
+            </div>
+            <p class="text-sm text-secondary" style="margin-top: var(--space-xs);">
+              Recognized for diligence, resolve, and performance throughout an intensive 24-hour hackathon conducted at
+              GVP College in December 2025.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHROMATIC STRIP: BAND FOREST (#33553c Full-Bleed Chromatic Band) -->
+    <section class="section chromatic-band-forest" aria-label="Security Operations and Threat Defense Focus">
+      <div class="container">
+        <div style="max-width: 840px;">
+          <div class="section-eyebrow" style="color: var(--color-accent-gold-soft); margin-bottom: var(--space-xs);">
+            Operational Readiness &bull; Threat Detection &bull; Defensive Architecture
+          </div>
+          <h2 class="section-title"
+            style="color: #ffffff; margin-bottom: var(--space-md); font-family: var(--font-serif); font-weight: 400;">
+            Security Operations &amp; Defensive Engineering
+          </h2>
+          <p
+            style="color: rgba(255, 255, 255, 0.92); font-size: 1.0625rem; line-height: 1.5; margin-bottom: var(--space-xl);">
+            Combining foundational network defense, structured vulnerability assessment methodologies, and rigorous
+            hands-on laboratory practice. Prepared for immediate contribution in Security Operations Center (SOC)
+            environments, security analysis roles, and offensive security internships.
+          </p>
+          <div style="display: flex; flex-wrap: wrap; gap: var(--space-sm);">
+            <a href="#projects" class="btn btn-primary-inverse">Review Security Case Studies</a>
+            <a href="#certifications" class="btn btn-secondary-inverse">View 12 Verified Credentials</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECURITY LABS & CTFs SECTION (Canvas White Rung 0) -->
+    <section class="section section-band-white" id="labs">
+      <div class="container container-narrow">
+        <header class="section-header">
+          <div class="section-eyebrow">Hands-On Practice</div>
+          <h2 class="section-title">Security Labs &amp; Practical Learning</h2>
+          <p class="section-description">
+            Continuous engagement in defensive and offensive security laboratories.
+          </p>
+        </header>
+
+        <div class="card" style="margin-bottom: var(--space-xl);">
+          <div
+            style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: var(--space-sm); margin-bottom: var(--space-md);">
+            <div>
+              <h3 style="font-size: 1.25rem;">TryHackMe Platform Status</h3>
+              <p class="text-sm text-muted">Defensive fundamentals, Linux rooms, and network triage exercises.</p>
+            </div>
+            <a href="https://tryhackme.com/p/samihzs249" class="btn btn-primary btn-sm" target="_blank"
+              rel="noopener noreferrer">
+              View Verified Profile &rarr;
+            </a>
+          </div>
+
+          <div class="telemetry-grid" style="margin-top: 0; margin-bottom: var(--space-lg);">
+            <div class="telemetry-card">
+              <span class="telemetry-label">Current Rank</span>
+              <span class="telemetry-value" style="color: var(--accent-emerald);">Pathfinder</span>
+            </div>
+            <div class="telemetry-card">
+              <span class="telemetry-label">Global Standing</span>
+              <span class="telemetry-value">Top 35% Global Ranking</span>
+            </div>
+            <div class="telemetry-card">
+              <span class="telemetry-label">Completed Rooms</span>
+              <span class="telemetry-value">10+ Rooms</span>
+            </div>
+          </div>
+
+          <div style="display: flex; justify-content: center; padding: var(--space-sm) 0;">
+            <img src="https://tryhackme-badges.s3.amazonaws.com/samihzs249.png"
+              alt="TryHackMe Live Status Badge for samihzs249"
+              style="max-width: 100%; height: auto; border-radius: var(--radius-sm);" loading="lazy" />
+          </div>
+        </div>
+
+        <div class="card" style="border-style: dashed;">
+          <h4 style="color: var(--text-primary); margin-bottom: var(--space-xs);">Technical Write-ups &amp; Lab Notes
+            (In Progress)</h4>
+          <p class="text-sm text-secondary">
+            Structured walkthroughs for completed TryHackMe challenge rooms and upcoming CTF competitions are documented
+            in my public <a href="https://github.com/SAMIHZS/CYBERSECURITY-PROJECTS" class="text-blue"
+              style="color: var(--accent-blue-light);" target="_blank" rel="noopener noreferrer">SecLearning
+              Repository</a>. Dedicated write-up articles will appear here following responsible disclosure guidelines.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CERTIFICATIONS & CREDENTIALS SECTION (Canvas Tint Rung 2) -->
+    <section class="section section-band-tint" id="certifications">
+      <div class="container">
+        <header class="section-header">
+          <div class="section-eyebrow">Verified Credentials</div>
+          <h2 class="section-title">Certifications &amp; Training</h2>
+          <p class="section-description">
+            Verified course completions and institutional credentials extracted from primary documentation. Click any
+            card to inspect the full certificate in the lightbox viewer.
+          </p>
+        </header>
+
+        <div class="cert-grid">
+          <!-- Cert 1: Foundations of Cybersecurity -->
+          <article class="cert-card"
+            data-cert-full="assets/images/certifications/google_foundations_cybersecurity.webp">
+            <div class="cert-thumbnail">
+              <img src="assets/images/certifications/google_foundations_cybersecurity.webp"
+                alt="Foundations of Cybersecurity Certificate" loading="lazy" />
+              <div class="cert-badge-overlay"><span class="badge badge-blue">Google &bull; Coursera</span></div>
+            </div>
+            <div class="cert-body">
+              <div>
+                <span class="cert-issuer">Google</span>
+                <h3 class="cert-name">Foundations of Cybersecurity</h3>
+              </div>
+              <div
+                style="display: flex; justify-content: space-between; align-items: center; border-top: 1px solid var(--border-subtle); padding-top: var(--space-sm);">
+                <span class="cert-date">29 May 2025</span>
+                <button class="btn btn-outline btn-sm" aria-label="View Foundations Certificate">View
+                  Certificate</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Cert 2: Play It Safe: Manage Security Risks -->
+          <article class="cert-card" data-cert-full="assets/images/certifications/google_play_it_safe_risks.webp">
+            <div class="cert-thumbnail">
+              <img src="assets/images/certifications/google_play_it_safe_risks.webp" alt="Play It Safe Certificate"
+                loading="lazy" />
+              <div class="cert-badge-overlay"><span class="badge badge-blue">Google &bull; Coursera</span></div>
+            </div>
+            <div class="cert-body">
+              <div>
+                <span class="cert-issuer">Google</span>
+                <h3 class="cert-name">Play It Safe: Manage Security Risks</h3>
+              </div>
+              <div
+                style="display: flex; justify-content: space-between; align-items: center; border-top: 1px solid var(--border-subtle); padding-top: var(--space-sm);">
+                <span class="cert-date">7 June 2025</span>
+                <button class="btn btn-outline btn-sm" aria-label="View Play It Safe Certificate">View
+                  Certificate</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Cert 3: Connect and Protect: Networks -->
+          <article class="cert-card" data-cert-full="assets/images/certifications/google_connect_protect_networks.webp">
+            <div class="cert-thumbnail">
+              <img src="assets/images/certifications/google_connect_protect_networks.webp"
+                alt="Connect and Protect Certificate" loading="lazy" />
+              <div class="cert-badge-overlay"><span class="badge badge-blue">Google &bull; Coursera</span></div>
+            </div>
+            <div class="cert-body">
+              <div>
+                <span class="cert-issuer">Google</span>
+                <h3 class="cert-name">Connect and Protect: Networks and Network Security</h3>
+              </div>
+              <div
+                style="display: flex; justify-content: space-between; align-items: center; border-top: 1px solid var(--border-subtle); padding-top: var(--space-sm);">
+                <span class="cert-date">26 January 2026</span>
+                <button class="btn btn-outline btn-sm" aria-label="View Connect and Protect Certificate">View
+                  Certificate</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Cert 4: Tools of the Trade: Linux and SQL -->
+          <article class="cert-card" data-cert-full="assets/images/certifications/google_tools_linux_sql.webp">
+            <div class="cert-thumbnail">
+              <img src="assets/images/certifications/google_tools_linux_sql.webp"
+                alt="Tools of the Trade Linux and SQL Certificate" loading="lazy" />
+              <div class="cert-badge-overlay"><span class="badge badge-blue">Google &bull; Coursera</span></div>
+            </div>
+            <div class="cert-body">
+              <div>
+                <span class="cert-issuer">Google</span>
+                <h3 class="cert-name">Tools of the Trade: Linux and SQL</h3>
+              </div>
+              <div
+                style="display: flex; justify-content: space-between; align-items: center; border-top: 1px solid var(--border-subtle); padding-top: var(--space-sm);">
+                <span class="cert-date">28 February 2026</span>
+                <button class="btn btn-outline btn-sm" aria-label="View Linux and SQL Certificate">View
+                  Certificate</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Cert 5: Assets, Threats, and Vulnerabilities -->
+          <article class="cert-card"
+            data-cert-full="assets/images/certifications/google_assets_threats_vulnerabilities.webp">
+            <div class="cert-thumbnail">
+              <img src="assets/images/certifications/google_assets_threats_vulnerabilities.webp"
+                alt="Assets, Threats, and Vulnerabilities Certificate" loading="lazy" />
+              <div class="cert-badge-overlay"><span class="badge badge-blue">Google &bull; Coursera</span></div>
+            </div>
+            <div class="cert-body">
+              <div>
+                <span class="cert-issuer">Google</span>
+                <h3 class="cert-name">Assets, Threats, and Vulnerabilities</h3>
+              </div>
+              <div
+                style="display: flex; justify-content: space-between; align-items: center; border-top: 1px solid var(--border-subtle); padding-top: var(--space-sm);">
+                <span class="cert-date">21 May 2026</span>
+                <button class="btn btn-outline btn-sm" aria-label="View Assets and Threats Certificate">View
+                  Certificate</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Cert 6: Introduction to Security in AI -->
+          <article class="cert-card" data-cert-full="assets/images/certifications/google_intro_security_ai.webp">
+            <div class="cert-thumbnail">
+              <img src="assets/images/certifications/google_intro_security_ai.webp" alt="Security in AI Certificate"
+                loading="lazy" />
+              <div class="cert-badge-overlay"><span class="badge badge-blue">Google Cloud &bull; Coursera</span></div>
+            </div>
+            <div class="cert-body">
+              <div>
+                <span class="cert-issuer">Google Cloud</span>
+                <h3 class="cert-name">Introduction to Security in the World of AI</h3>
+              </div>
+              <div
+                style="display: flex; justify-content: space-between; align-items: center; border-top: 1px solid var(--border-subtle); padding-top: var(--space-sm);">
+                <span class="cert-date">26 April 2026</span>
+                <button class="btn btn-outline btn-sm" aria-label="View Security in AI Certificate">View
+                  Certificate</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Cert 7: Future Interns Completion -->
+          <article class="cert-card" data-cert-full="assets/images/certifications/future_interns_completion.webp">
+            <div class="cert-thumbnail">
+              <img src="assets/images/certifications/future_interns_completion.webp"
+                alt="Future Interns Internship Certificate" loading="lazy" />
+              <div class="cert-badge-overlay"><span class="badge badge-emerald">Internship</span></div>
+            </div>
+            <div class="cert-body">
+              <div>
+                <span class="cert-issuer">Future Interns</span>
+                <h3 class="cert-name">Cyber Security Internship Completion</h3>
+              </div>
+              <div
+                style="display: flex; justify-content: space-between; align-items: center; border-top: 1px solid var(--border-subtle); padding-top: var(--space-sm);">
+                <span class="cert-date">Apr &ndash; May 2026</span>
+                <button class="btn btn-outline btn-sm" aria-label="View Internship Certificate">View
+                  Certificate</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Cert 8: Future Interns LoR -->
+          <article class="cert-card" data-cert-full="assets/images/certifications/future_interns_lor.webp">
+            <div class="cert-thumbnail">
+              <img src="assets/images/certifications/future_interns_lor.webp" alt="Letter of Recommendation"
+                loading="lazy" />
+              <div class="cert-badge-overlay"><span class="badge badge-emerald">Recommendation</span></div>
+            </div>
+            <div class="cert-body">
+              <div>
+                <span class="cert-issuer">Future Interns</span>
+                <h3 class="cert-name">Official Letter of Recommendation</h3>
+              </div>
+              <div
+                style="display: flex; justify-content: space-between; align-items: center; border-top: 1px solid var(--border-subtle); padding-top: var(--space-sm);">
+                <span class="cert-date">May 2026</span>
+                <button class="btn btn-outline btn-sm" aria-label="View Letter of Recommendation">View Document</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Cert 9: Deloitte Cyber Simulation -->
+          <article class="cert-card" data-cert-full="assets/images/certifications/deloitte_cyber_simulation.webp">
+            <div class="cert-thumbnail">
+              <img src="assets/images/certifications/deloitte_cyber_simulation.webp"
+                alt="Deloitte Cyber Simulation Certificate" loading="lazy" />
+              <div class="cert-badge-overlay"><span class="badge badge-blue">Deloitte &bull; Forage</span></div>
+            </div>
+            <div class="cert-body">
+              <div>
+                <span class="cert-issuer">Deloitte Australia / Forage</span>
+                <h3 class="cert-name">Cyber Job Simulation Certificate</h3>
+              </div>
+              <div
+                style="display: flex; justify-content: space-between; align-items: center; border-top: 1px solid var(--border-subtle); padding-top: var(--space-sm);">
+                <span class="cert-date">June 9th, 2025</span>
+                <button class="btn btn-outline btn-sm" aria-label="View Deloitte Certificate">View Certificate</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Cert 10: SIH 2025 Regional Selection -->
+          <article class="cert-card" data-cert-full="assets/images/certifications/sih_2025_regional_selection.webp">
+            <div class="cert-thumbnail">
+              <img src="assets/images/certifications/sih_2025_regional_selection.webp"
+                alt="Smart India Hackathon 2025 Certificate" loading="lazy" />
+              <div class="cert-badge-overlay"><span class="badge badge-amber">SIH 2025</span></div>
+            </div>
+            <div class="cert-body">
+              <div>
+                <span class="cert-issuer">GVP College / Ministry of Education</span>
+                <h3 class="cert-name">SIH 2025 Regional Selection Appreciation</h3>
+              </div>
+              <div
+                style="display: flex; justify-content: space-between; align-items: center; border-top: 1px solid var(--border-subtle); padding-top: var(--space-sm);">
+                <span class="cert-date">24-09-2025</span>
+                <button class="btn btn-outline btn-sm" aria-label="View SIH 2025 Certificate">View Certificate</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Cert 11: Hogwarts 24h Hackathon -->
+          <article class="cert-card" data-cert-full="assets/images/certifications/hogwarts_24h_hackathon.webp">
+            <div class="cert-thumbnail">
+              <img src="assets/images/certifications/hogwarts_24h_hackathon.webp" alt="Hogwarts Hackathon Certificate"
+                loading="lazy" />
+              <div class="cert-badge-overlay"><span class="badge badge-neutral">Hackathon</span></div>
+            </div>
+            <div class="cert-body">
+              <div>
+                <span class="cert-issuer">GVP College (Autonomous)</span>
+                <h3 class="cert-name">24-Hour Hogwarts Hackathon Participation</h3>
+              </div>
+              <div
+                style="display: flex; justify-content: space-between; align-items: center; border-top: 1px solid var(--border-subtle); padding-top: var(--space-sm);">
+                <span class="cert-date">Dec 6&ndash;7, 2025</span>
+                <button class="btn btn-outline btn-sm" aria-label="View Hackathon Certificate">View Certificate</button>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <div class="cert-subsection" style="margin-top: var(--space-xxxl);">
+          <h3 style="margin-bottom: var(--space-lg);">Additional Technical Workshops</h3>
+          <div class="cert-grid">
+            <!-- Cert 12: 3D Printing Workshop -->
+            <article class="cert-card" data-cert-full="assets/images/certifications/teckybot_3d_printing_workshop.webp">
+              <div class="cert-thumbnail">
+                <img src="assets/images/certifications/teckybot_3d_printing_workshop.webp"
+                  alt="3D Printing Workshop Certificate" loading="lazy" />
+                <div class="cert-badge-overlay"><span class="badge badge-neutral">Workshop</span></div>
+              </div>
+              <div class="cert-body">
+                <div>
+                  <span class="cert-issuer">Teckybot &bull; GVP College</span>
+                  <h3 class="cert-name">2 Days Workshop on 3D Printing</h3>
+                </div>
+                <div
+                  style="display: flex; justify-content: space-between; align-items: center; border-top: 1px solid var(--border-subtle); padding-top: var(--space-sm);">
+                  <span class="cert-date">Jan 5&ndash;6, 2026</span>
+                  <button class="btn btn-outline btn-sm" aria-label="View Workshop Certificate">View Certificate</button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION (Canvas Warm Rung 3 & Channel Columns with 2px Divider) -->
+    <section class="section section-band-warm" id="contact">
+      <div class="container">
+        <header class="section-header" style="text-align: center; margin-bottom: var(--space-xxxl);">
+          <div class="section-eyebrow">Direct Channels</div>
+          <h2 class="section-title">Contact &amp; Candidate Inquiries</h2>
+          <p class="section-description" style="margin-left: auto; margin-right: auto;">
+            Available for Cybersecurity Internships, SOC Analyst opportunities, and application security assessments.
+          </p>
+        </header>
+
+        <div class="contact-channel-row">
+          <!-- Column 1: Direct Inquiries -->
+          <div class="channel-column">
+            <div>
+              <div class="channel-icon">
+                <svg viewBox="0 0 24 24" style="width: 28px; height: 28px; fill: currentColor;">
+                  <path
+                    d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
+                </svg>
+              </div>
+              <h3 class="channel-title">Direct Communication</h3>
+              <p class="channel-desc">
+                Direct candidate communication channel for recruiters, engineering leads, and academic supervisors.
+              </p>
+            </div>
+            <div style="display: flex; flex-direction: column; gap: var(--space-xs);">
+              <a href="mailto:samihzs249@gmail.com" class="text-link"
+                style="font-size: 0.9375rem;">samihzs249@gmail.com</a>
+              <button class="btn btn-secondary btn-sm" id="copyEmailBtn" aria-label="Copy email address"
+                style="margin-top: 8px;">
+                <svg viewBox="0 0 24 24" class="btn-icon">
+                  <path
+                    d="M16 1H4c-1.1 0-2 .9-2 2v14h2V3h12V1zm3 4H8c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h11c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm0 16H8V7h11v14z" />
+                </svg>
+                Copy Email
+              </button>
+            </div>
+          </div>
+
+          <!-- Column 2: Professional Networks -->
+          <div class="channel-column">
+            <div>
+              <div class="channel-icon">
+                <svg viewBox="0 0 24 24" style="width: 28px; height: 28px; fill: currentColor;">
+                  <path
+                    d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.79M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+                </svg>
+              </div>
+              <h3 class="channel-title">Professional Networks</h3>
+              <p class="channel-desc">
+                Public technical repositories, code samples, and professional cybersecurity network presence.
+              </p>
+            </div>
+            <div style="display: flex; flex-direction: column; gap: var(--space-xs);">
+              <a href="https://www.linkedin.com/in/sami-hzs/" class="text-link" target="_blank"
+                rel="noopener noreferrer">LinkedIn Profile &rarr;</a>
+              <a href="https://github.com/SAMIHZS" class="text-link" target="_blank" rel="noopener noreferrer">GitHub
+                Profile (@SAMIHZS) &rarr;</a>
+            </div>
+          </div>
+
+          <!-- Column 3: Candidate Materials -->
+          <div class="channel-column">
+            <div>
+              <div class="channel-icon">
+                <svg viewBox="0 0 24 24" style="width: 28px; height: 28px; fill: currentColor;">
+                  <path
+                    d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z" />
+                </svg>
+              </div>
+              <h3 class="channel-title">Candidate Materials</h3>
+              <p class="channel-desc">
+                Curated documentation, verified platform achievements, and current candidate curriculum vitae.
+              </p>
+            </div>
+            <div style="display: flex; flex-direction: column; gap: var(--space-xs);">
+              <a href="assets/resume/resume.pdf" class="btn btn-primary btn-sm" target="_blank"
+                rel="noopener noreferrer">
+                Download Resume (PDF)
+              </a>
+              <a href="https://tryhackme.com/p/samihzs249" class="text-link" target="_blank" rel="noopener noreferrer"
+                style="margin-top: 6px;">
+                TryHackMe Profile (Top 35%) &rarr;
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Accessible Certificate Lightbox Modal -->
+  <div class="modal" id="certModal" role="dialog" aria-modal="true" aria-hidden="true"
+    aria-label="Certificate Image Viewer">
+    <div class="modal-dialog">
+      <button class="modal-close" id="closeModal" aria-label="Close certificate viewer">
+        <svg viewBox="0 0 24 24" style="width: 20px; height: 20px; fill: currentColor;">
+          <path
+            d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z" />
+        </svg>
+      </button>
+
+      <button class="modal-nav-btn prev" id="prevCert" aria-label="Previous certificate">
+        <svg viewBox="0 0 24 24" style="width: 24px; height: 24px; fill: currentColor;">
+          <path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z" />
+        </svg>
+      </button>
+
+      <div class="modal-image-wrapper">
+        <img src="" alt="Selected Certificate Full View" id="modalImg" class="modal-img" />
+      </div>
+
+      <button class="modal-nav-btn next" id="nextCert" aria-label="Next certificate">
+        <svg viewBox="0 0 24 24" style="width: 24px; height: 24px; fill: currentColor;">
+          <path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z" />
+        </svg>
+      </button>
+
+      <p class="modal-caption" id="modalCaption"></p>
+    </div>
+  </div>
+
+  <!-- Oracle Footer (105px Tall Canvas Surface) -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-content">
+      <div style="display: flex; align-items: center; gap: var(--space-md); flex-wrap: wrap;">
+        <span class="footer-brand">Shaik Sami Hassan</span>
+        <span style="color: var(--color-hairline);">|</span>
+        <span style="font-size: 0.75rem; color: var(--color-muted);">Cybersecurity Student &bull; BCA (Hons.)
+          2027</span>
+      </div>
+
+      <ul class="footer-links">
+        <li><a href="#about" class="footer-link">About</a></li>
+        <li><a href="#experience" class="footer-link">Experience</a></li>
+        <li><a href="#projects" class="footer-link">Projects</a></li>
+        <li><a href="#certifications" class="footer-link">Credentials</a></li>
+        <li><a href="https://github.com/SAMIHZS" class="footer-link" target="_blank"
+            rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/sami-hzs/" class="footer-link" target="_blank"
+            rel="noopener noreferrer">LinkedIn</a></li>
+        <li><a href="assets/resume/resume.pdf" class="footer-link" target="_blank" rel="noopener noreferrer">Resume</a>
+        </li>
+      </ul>
+
+      <div style="font-size: 0.75rem; color: var(--color-muted);">
+        &copy; <span id="currentYear">2026</span> Shaik Sami Hassan. samihzs.in
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js?v=20261208h"></script>
 </body>
 
 </html>
